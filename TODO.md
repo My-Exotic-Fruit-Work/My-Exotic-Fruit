@@ -68,7 +68,6 @@
     - Shorter / easier to read descriptions
     - New pictures with transparent backgrounds...
     - Make product summaries shorter (~100 chars)
-    - Highlight continent of product
     - Make pre-order more clear
       - How to handle delivery charge
   - We need new category logos & backgrounds
