@@ -133,6 +133,76 @@
     </div>
   </section>
 
+  <!-- gifting section -->
+  <section class="mid-category-wrapper container l-padding-top-d xxl-padding-top-m">
+    <h2 class="flex-display flex-justify-left section-title l-padding-right l-margin-btm-m">
+      <span>
+        Luxury gifts
+      </span>
+    </h2>
+    <div class="flex-grid flex-wrap-wrap">
+      <div class="gifting-splider splide flex-col d-col-8 m-col-12 auto-margin">
+        <div class="splide__track">
+          <ul class="splide__list mid-category-container">
+            [ekm:showdata]
+
+            data='products';
+            location='153';
+
+            cols='1';
+            rows='100';
+            counterreset='';
+            page_navigation='no';
+
+            orderby='orderlocation;
+            skiprecords='0';
+            excludelist='';
+            includelist='';
+
+            editbuttons='YES';
+
+            image_ratio='500';
+            image_width='auto';
+            image_height='auto';
+
+            font_formatting='no';
+
+            output_start='<li class="hide-errors">';
+              output_row_start='';
+              output_column_start='';
+              output_item='
+            </li>
+            <li class="splide__slide hp-category-[counter] hp-category">
+              <div class="hp-category-img-[counter] square-splide">
+                [image]
+              </div>
+
+              <div class="body-text dark-text center-text s-margin-top-d s-margin-top-m l-margin-btm-m l-margin-btm-d">
+                [name]
+              </div>
+            </li>
+            <li class="hide-errors">';
+              output_column_end='';
+              output_row_end='';
+              output_end='</li>';
+
+            output_column_blank='';
+
+            [/ekm:showdata]
+          </ul>
+        </div>
+      </div>
+      <div class="flex-col d-col-4 m-col-12">
+        <video class="max-width-100" disablepictureinpicture playsinline controls
+          poster="https://my-exotic-fruit.myexoticfruit.workers.dev/images/home/gift-basket-thumbnail.webp">
+          <source src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/home/gift-basket.webm"
+            type="video/webm">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  </section>
+
   <section class="mid-category-wrapper container xxl-padding-top-d xxl-padding-top-m">
     <h2 class="flex-display flex-justify-left section-title l-padding-right l-margin-btm-m l-margin-btm-d">
       <span>
@@ -595,76 +665,6 @@
         </div>
       </div>';
       [/ekm:showdata]
-    </div>
-  </section>
-
-  <!-- selection boxes for gifting section -->
-  <section class="mid-category-wrapper container l-padding-top-d xxl-padding-top-m">
-    <h2 class="flex-display flex-justify-left section-title l-padding-right l-margin-btm-m">
-      <span>
-        Amazing gifts
-      </span>
-    </h2>
-    <div class="flex-grid flex-wrap-wrap">
-      <div class="gifting-splider splide flex-col d-col-8 m-col-12 auto-margin">
-        <div class="splide__track">
-          <ul class="splide__list mid-category-container">
-            [ekm:showdata]
-
-            data='products';
-            location='158';
-
-            cols='1';
-            rows='100';
-            counterreset='';
-            page_navigation='no';
-
-            orderby='orderlocation;
-            skiprecords='0';
-            excludelist='';
-            includelist='';
-
-            editbuttons='YES';
-
-            image_ratio='500';
-            image_width='auto';
-            image_height='auto';
-
-            font_formatting='no';
-
-            output_start='<li class="hide-errors">';
-              output_row_start='';
-              output_column_start='';
-              output_item='
-            </li>
-            <li class="splide__slide hp-category-[counter] hp-category">
-              <div class="hp-category-img-[counter] square-splide">
-                [image]
-              </div>
-
-              <div class="body-text dark-text center-text s-margin-top-d s-margin-top-m l-margin-btm-m l-margin-btm-d">
-                [name]
-              </div>
-            </li>
-            <li class="hide-errors">';
-              output_column_end='';
-              output_row_end='';
-              output_end='</li>';
-
-            output_column_blank='';
-
-            [/ekm:showdata]
-          </ul>
-        </div>
-      </div>
-      <div class="flex-col d-col-4 m-col-12">
-        <video class="max-width-100" disablepictureinpicture playsinline controls
-          poster="https://my-exotic-fruit.myexoticfruit.workers.dev/images/home/gift-basket-thumbnail.webp">
-          <source src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/home/gift-basket.webm"
-            type="video/webm">
-          Your browser does not support the video tag.
-        </video>
-      </div>
     </div>
   </section>
 

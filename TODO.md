@@ -1,8 +1,4 @@
 # TODO
-- Maybe better sorting of products in categories? manual perhaps
-- Searching for products by month/continent/country
-- Re-sort products into categories
-  - Ensure products are shown in parent categories
 - Make the following pages:
   - About us
     - Still missing people on meet the team:
@@ -26,9 +22,8 @@
   - Guest amenity
   - Seasonal products page?
 - Accounts
-  - Data mining
+  - Data mining (very general, narrow down)
   - Loyalty scheme
-  - Track orders/pre-orders
 - Home page changes:
   - Advertise news letter prominently
   - Strongly encourage shopping in person
@@ -37,10 +32,6 @@
     - Keep "gifts" as one of the 3 header boxes
   - "Interested in corporate gifting"
     - Advertising our work for the king
-  - Amazing gifts section:
-    - Swap position with selection boxes
-    - Rename to "Luxury gifts"
-    - Change it to show the gifts section
 - Category page changes:
   - Out of stock to bottom
   - Really celebrate each category:
@@ -56,6 +47,10 @@
 - Decorate depending on season
   - General page decoration eg. tinsel for christmas, bats for halloween
 - Finishing touches:
+  - Maybe better sorting of products in categories? manual perhaps
+  - Searching for products by month/continent/country
+  - Re-sort products into categories
+    - Ensure products are shown in parent categories
   - Decide on footer tabs
   - Make payment work on site
   - Minimum spend
