@@ -1,50 +1,4 @@
 <article class="main-content">
-  <section class="usp-slider-section">
-    <div class="usp-slider splide container">
-      <div class="splide__track">
-        <div class="splide__list">
-          <div class="usp-item splide__slide flex-display flex-align-center flex-justify-center">
-            [ekm:element]
-            show='yes';
-            allowed_types='text,html';
-            element_reference='usp-text-1';
-            edit_button='YES';
-            output_start='<div class="usp-text">';
-              output_end='</div>';
-            element_name_default='Unique Selling Point';
-            output_default='Unique Selling Point';
-            [/ekm:element]
-          </div>
-          <div class="usp-item splide__slide flex-display flex-align-center flex-justify-center">
-            [ekm:element]
-            show='yes';
-            allowed_types='text,html';
-            element_reference='usp-text-2';
-            edit_button='YES';
-            output_start='<div class="usp-text">';
-              output_end='</div>';
-            element_name_default='Unique Selling Point';
-            output_default='Unique Selling Point';
-            [/ekm:element]
-          </div>
-          <div class="usp-item splide__slide flex-display flex-align-center flex-justify-center">
-            [ekm:element]
-            show='yes';
-            allowed_types='text,html';
-            element_reference='usp-text-3';
-            edit_button='YES';
-            output_start='<div class="usp-text">';
-              output_end='</div>';
-            element_name_default='Unique Selling Point';
-            output_default='Unique Selling Point';
-            [/ekm:element]
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
   <section class="promo-banner-wrapper xxl-padding-top-m xxl-padding-top-d">
     <div class="container">
       <div class="flex-grid flex-wrap-wrap flex-justify-center promo-banner-container">
@@ -982,31 +936,6 @@
 <script>
 
   document.addEventListener('DOMContentLoaded', function () {
-    // Initialises the USP slider
-    new Splide('.usp-slider', {
-      type: 'slide',
-      perPage: 3,
-      perMove: 1,
-      gap: 20,
-      pagination: false,
-      arrows: true,
-      trimSpace: false,
-      autoplay: true,
-      interval: 4000,
-      drag: true,
-      breakpoints: {
-        1200: {
-          perPage: 3,
-        },
-        992: {
-          perPage: 2,
-        },
-        768: {
-          perPage: 1,
-        },
-      },
-    }).mount();
-
     // Initialises the category promo slider
     new Splide('.category-splider', {
       type: 'loop',

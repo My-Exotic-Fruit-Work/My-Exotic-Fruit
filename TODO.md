@@ -25,7 +25,6 @@
     - Get customer testemonials
   - Guest amenity
   - Seasonal products page?
-- **number** / email prominent (in header)
 - Accounts
   - Data mining
   - Loyalty scheme

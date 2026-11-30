@@ -3,6 +3,35 @@
 <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@latest/dist/js/splide.min.js"></script>
 
 <script>
+  document.addEventListener('DOMContentLoaded', function () {
+    // Initialises the USP slider
+    new Splide('.usp-slider', {
+      type: 'slide',
+      perPage: 3,
+      perMove: 1,
+      gap: 20,
+      pagination: false,
+      arrows: true,
+      trimSpace: false,
+      autoplay: true,
+      interval: 4000,
+      drag: true,
+      breakpoints: {
+        1200: {
+          perPage: 3,
+        },
+        992: {
+          perPage: 2,
+        },
+        768: {
+          perPage: 1,
+        },
+      },
+    }).mount();
+  });
+</script>
+
+<script>
   document.addEventListener("DOMContentLoaded", function () {
     const messageEl = document.getElementById('_EKM_PRODUCTADDCARTMESSAGE');
     const qtyEl = document.querySelector('.prod-page-qty');
