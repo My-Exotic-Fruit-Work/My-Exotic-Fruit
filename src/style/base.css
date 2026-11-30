@@ -75,10 +75,8 @@ body {
   --split-top: 1px solid var(--grey-tint);
   --split-padding: 16px;
 
-  --story-margin: 0;
   --story-width: 95%;
-  --story-margin-left: 0;
-  --story-margin-right: calc(100% - var(--story-width));
+  --story-margin: 0;
 
   --promo-icon-z: -2;
 
@@ -99,10 +97,8 @@ body {
 
     --promo-icon-z: inherit;
 
-    --story-margin: calc(var(--story-width) * 0.5);
-    --story-width: 45%;
-    --story-margin-left: calc(25% - (var(--story-width)*0.5));
-    --story-margin-right: calc(75% - (var(--story-width)*0.5));
+    --story-width: 50%;
+    --story-margin: 15%
   }
 
   margin: auto;

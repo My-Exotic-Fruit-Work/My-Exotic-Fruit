@@ -1,19 +1,23 @@
-/* todo: MOBILE!!! */
 .\$story {
   display: var(--flex);
   flex-wrap: wrap;
 
   >div {
-    flex: 0 0 50%;
-    max-width: 50%;
+    flex: 0 0 var(--story-width);
+    max-width: var(--story-width);
     box-sizing: border-box;
+
+    img {
+      display: block;
+      margin-inline: auto;
+    }
   }
 
   >:nth-child(even) {
-    margin-top: 15%;
+    margin-top: var(--story-margin);
 
     &:not(:last-child) {
-      margin-bottom: -15%;
+      margin-bottom: calc(-1 * var(--story-margin));
     }
   }
 }
