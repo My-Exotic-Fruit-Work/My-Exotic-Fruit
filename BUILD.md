@@ -180,6 +180,7 @@ Where the component in `header.html` is:
 
 ### TODO
 - applyPost and clean arent documented
+- SPEED
 - createFiles isnt documented (or even used)
 - Finish build-embed
   - External css is required for loading fonts.

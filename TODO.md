@@ -9,7 +9,7 @@
   - Trade buyers
     - Book a sales call button
     - Ask AI "we are a specialist fruit company offering B2B services, tell us what we should put on a page intended for our business buyers"
-    - Trade accounts
+    - Trade accounts [here](https://youraccount.28.ekm.net/admin/features/#/ViewFeature/trade-discounts/Install)
       - Discounts
       - Minimum spend of 250
     - Button to create trade account
@@ -23,9 +23,7 @@
   - Seasonal products page?
 - Accounts
   - Data mining (very general, narrow down)
-  - Loyalty scheme
 - Home page changes:
-  - Advertise news letter prominently
   - Strongly encourage shopping in person
     - Advertise picking up at the warehouse too
   - Rotate 3 header boxes per season
