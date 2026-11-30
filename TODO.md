@@ -20,11 +20,18 @@
     - Huge quantities of single items are ideal
     - Advertise companies we sell for (a LOT)
       - This means asking nicely if we are allowed to say so
+        - Remind sharon to ask if allowed to include logos
       - List can be found at [link for self](<../../Documents/new website/buyers.txt>)
     - Get customer testemonials
   - Guest amenity
   - Seasonal products page?
+- **number** / email prominent (in header)
+- Accounts
+  - Data mining
+  - Loyalty scheme
+  - Track orders/pre-orders
 - Home page changes:
+  - Advertise news letter prominently
   - Strongly encourage shopping in person
     - Advertise picking up at the warehouse too
   - Rotate 3 header boxes per season
@@ -36,26 +43,46 @@
     - Rename to "Luxury gifts"
     - Change it to show the gifts section
 - Category page changes:
+  - Out of stock to bottom
   - Really celebrate each category:
     - 2 promos minimum
       - Instagram videos in categories
       - Recipes in categories
       - Anything trendy
+    - Jack's pick of the week (on automatic rotation / newest product)
+    - Advertising to people to make videos
+      - trending videos 1 side then "join the trend" with a link to buy
+  - advertise that good posts get discounts
   - Sales fire at bottom of pages for recommending products
 - Decorate depending on season
   - General page decoration eg. tinsel for christmas, bats for halloween
 - Finishing touches:
   - Decide on footer tabs
   - Make payment work on site
+  - Minimum spend
+  - Shipping integration
+  - Integrated email backend
+  - Quick email options:
+    - Part dispatch
+    - 3 day delay
   - Negotiate cost of higher tier
   - Figure out why style doesn't load for Colin (maybe fixed)
   - Button at checkout asking if they're happy with substitutions
   - Fixing products:
+    - Add email about stock box always
+    - Add tick box to sign up to newsletter on out of stock products
     - Re-sort products into categories
     - Give each product USPs (delegate to Colin for insight)
+    - Shorter / easier to read descriptions
     - New pictures with transparent backgrounds...
     - Make product summaries shorter (~100 chars)
+    - Highlight continent of product
+    - Make pre-order more clear
+      - How to handle delivery charge
   - We need new category logos & backgrounds
+  - Pop up for newsletter when purchasing
+  - Live chat
+  - Figure out discount codes
 - External:
   - Invoice script:
     - Track when whats bought
