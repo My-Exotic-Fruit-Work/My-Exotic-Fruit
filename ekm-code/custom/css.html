@@ -2618,27 +2618,27 @@
     width: 100%;
     max-width: 1000px;
     margin: 1.5rem auto 0;
-  }
 
-  .origin-map svg {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-width: 100%;
-  }
+    svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-width: 100%;
+      fill: #000;
+      stroke: #393939;
+      paint-order: stroke fill;
 
-  .origin-map svg path {
-    fill: #000;
-    stroke: #393939;
-    stroke-width: 0.6;
-    transition: fill 0.2s ease;
-  }
+      .continent-highlighted {
+        fill: #052a0c;
+        stroke: #fff;
+      }
 
-  .origin-map svg path.highlighted {
-    fill: #32cd32 !important;
-    stroke: #fff !important;
-    stroke-width: 1.5 !important;
-    paint-order: stroke fill;
+      .highlighted {
+        fill: #02f402;
+        stroke: #02f402;
+        stroke-width: 5;
+      }
+    }
   }
 
   /*   

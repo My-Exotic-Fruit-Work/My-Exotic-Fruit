@@ -1712,7 +1712,7 @@
 
             try {
               const response = await fetch(
-                'https://files.ekmcdn.com/b940b1/resources/design/world.svg'
+                'https://files.ekmcdn.com/b940b1/resources/design/world.svg?v=5C16FB8C-D9E1-4A51-92AB-FE8236866A64'
               );
 
               if (!response.ok) throw new Error('Failed to load SVG');
@@ -1728,6 +1728,11 @@
                 if (!origin.includes(path.getAttribute('title').toLowerCase())) return;
 
                 path.classList.add('highlighted');
+
+                svg.querySelectorAll(`[data-continent="${path.dataset.continent}"]`).forEach(path => {
+                  path.classList.add('continent-highlighted');
+                });
+
                 count++;
               });
 
