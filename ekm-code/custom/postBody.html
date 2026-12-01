@@ -61,21 +61,6 @@
 </script>
 
 <script>
-  document.addEventListener("DOMContentLoaded", function () {
-
-    var path = window.location.pathname.toLowerCase();
-    var mainContent = document.querySelector(".main-content-webpage");
-
-    if (!mainContent) return;
-
-    if (path.includes("shop") || path.includes("trade")) {
-      mainContent.classList.add("full-width");
-    }
-
-  });
-</script>
-
-<script>
   // todo: tilt
   const image = document.querySelectorAll('.tilt-image').forEach(image => {
     image.addEventListener('mousemove', e => {
