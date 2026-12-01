@@ -81,6 +81,8 @@ const SCRIPTS = fs.readdirSync("./scripts")
 
 const BASE = fs.readFileSync("./components/base.html").toString();
 
+// todo: for speed, this should somehow keep track of files?
+//  fs.watch makes sense ig...
 function recompileProject() {
   fs.rmSync("build", { recursive: true, force: true });
   for (const scriptFile of SCRIPTS) {
@@ -93,6 +95,7 @@ function recompileProject() {
   }
 }
 
+// todo: this should also recompile anything referenced via link/href.
 function recompileFile(file) {
   if (!file.path.endsWith(".html")) {
     fs.mkdirSync(path.dirname(file.outputPath), { recursive: true });
