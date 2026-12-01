@@ -1077,4 +1077,167 @@
   show_hover_thumbnail='yes';
   hover_thumbnail_fade='no';
   [/ekm:showdata]
+
+  <!-- todo: salesfire can supposedly guess what products they like? -->
+  <section class="mid-category-wrapper container l-padding-top-d xxl-padding-top-m">
+    <h2 class="flex-display flex-justify-left section-title l-padding-right l-margin-btm-m">
+      <span>
+        You may also like
+      </span>
+    </h2>
+    <div class="flex-grid flex-wrap-wrap">
+      <div class="salesfire-splider splide flex-col d-col-12 m-col-12 auto-margin">
+        <div class="splide__track">
+          <ul class="splide__list mid-category-container">
+            [ekm:showdata]
+
+            data='products';
+            location='164';
+
+            cols='1';
+            rows='100';
+            counterreset='';
+            page_navigation='no';
+
+            orderby='orderlocation;
+            skiprecords='0';
+            excludelist='';
+            includelist='';
+
+            editbuttons='YES';
+
+            image_ratio='500';
+            image_width='auto';
+            image_height='auto';
+
+            font_formatting='no';
+
+            output_start='<li class="hide-errors">';
+              output_row_start='';
+              output_column_start='';
+              output_item='
+            </li>
+            <li class="splide__slide hp-category-[counter] hp-category">
+              <div class="hp-category-img-[counter] square-splide">
+                [image]
+              </div>
+
+              <div
+                class="body-text dark-text s-margin-top-d s-margin-top-m l-margin-btm-m l-margin-btm-d prod-item-name-ellipsis">
+                [name]
+              </div>
+
+              {price}
+              <div
+                class="flex-display flex-align-baseline prod-price-wrapper s-margin-top-m s-margin-top-d trade-login-hide">
+                <div class="prod-item-price">
+                  [price]
+                </div>
+              </div>
+              {/price}
+
+              [ekm:if]
+              iftype='PRICES_HIDDEN';
+              ifthen='
+              <div class="ekm-trade-discount-wrapper">
+                <p class="trade-account"><a href="/account/login">Login</a> to view prices</p>
+              </div>
+              ';
+              ifelse='';
+              [/ekm:if]
+
+              {quickview}
+              <div class="quickview-btn-wrapper quickview-btn-wrapper_large-col trade-login-hide">
+                [ekm:nested_if]
+                iftype="EQUALS";
+                ifvalue="[has-options]";
+                ifvalue2="yes";
+                ifthen="
+                [ekm:nested_element]
+                element_reference="more_details_qv";
+                output_start="<a href="[url]" class="quickview-btn options_cta">";
+                  output_end="</a>";
+                output_default="More details";
+                [/ekm:nested_element]
+                ";
+                ifelse="
+                [ekm:nested_element]
+                element_reference="add_to_cart_qv";
+                output_start="<a href="[add_to_cart_link-url]" class="quickview-btn options_cta">";
+                  output_end="</a>";
+                output_default="Add to cart";
+                [/ekm:nested_element]
+                ";
+                [/ekm:nested_if]
+
+                <div class="qv-btn">[quickview]</div>
+              </div>
+              {/quickview}
+              {!quickview}
+
+              [ekm:if]
+              iftype='FEATURE_ACTIVE';
+              ifvalue='FEATURE-QUICKVIEW';
+              ifthen='
+              <div class="quickview-btn-wrapper quickview-btn-wrapper_large-col trade-login-hide">
+                {stock-variants}
+                [ekm:nested_if]
+
+                iftype="GREATERTHAN";
+                ifvalue="[stock-variants]";
+                ifvalue2="0";
+                ifthen="
+                [ekm:nested_element]
+                element_reference="add_to_cart_qv";
+                output_start="<a href="[add_to_cart_link-url]" class="quickview-btn stock_cta">";
+                  output_end="</a>";
+                output_default="Add to cart";
+                [/ekm:nested_element]
+                ";
+                ifelse="
+                [ekm:nested_element]
+                element_reference="out-of-stock-element";
+                output_start="<a href="[url]" class="quickview-btn oos-btn">";
+                  output_end="</a><!--/.quickview-btn oos-btn-->";
+                output_default="Out of stock";
+                [/ekm:nested_element]
+                ";
+                [/ekm:nested_if]
+                {/stock-variants}
+              </div>
+              ';
+              ifelse='';
+              [/ekm:if]
+              {/!quickview}
+            </li>
+            <li class="hide-errors">';
+              output_column_end='';
+              output_row_end='';
+              output_end='</li>';
+
+            output_column_blank='';
+
+            [/ekm:showdata]
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
 </article>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    // Initialises the category promo slider
+    new Splide('.salesfire-splider', {
+      type: 'loop',
+      perPage: 6,
+      gap: 20,
+      pagination: false,
+      breakpoints: {
+        768: {
+          perPage: 3,
+        }
+      },
+    }).mount();
+  });
+</script>

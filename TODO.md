@@ -41,7 +41,6 @@
     - Advertising to people to make videos
       - trending videos 1 side then "join the trend" with a link to buy
   - advertise that good posts get discounts
-  - Sales fire at bottom of pages for recommending products
 - Decorate depending on season
   - General page decoration eg. tinsel for christmas, bats for halloween
 - Finishing touches:
@@ -74,6 +73,7 @@
   - Pop up for newsletter when purchasing
   - Live chat
   - Figure out discount codes
+  - [Trustpilot widget in header](https://businessapp.b2b.trustpilot.com/trustbox/)
 - External:
   - Invoice script:
     - Track when whats bought
