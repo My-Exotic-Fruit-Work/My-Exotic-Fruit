@@ -24,8 +24,6 @@
 - Accounts
   - Data mining (very general, narrow down)
 - Home page changes:
-  - Strongly encourage shopping in person
-    - Advertise picking up at the warehouse too
   - Rotate 3 header boxes per season
     - Keep "gifts" as one of the 3 header boxes
   - "Interested in corporate gifting"
