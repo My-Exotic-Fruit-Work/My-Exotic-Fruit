@@ -26,8 +26,6 @@
 - Home page changes:
   - Rotate 3 header boxes per season
     - Keep "gifts" as one of the 3 header boxes
-  - "Interested in corporate gifting"
-    - Advertising our work for the king
 - Category page changes:
   - Out of stock to bottom
   - Really celebrate each category:
