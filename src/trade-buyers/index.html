@@ -159,4 +159,109 @@ $end-head^
       </div>
     </div>
   </section>
+
+  <section class="$contact-form">
+    <h2>Become our partner</h2>
+    <p>
+      To request a trade account for discounts or for general enquiries
+      you can reach us via the form below,
+      or by email <a href="mailto:info@myexoticfruit.com" target="_blank">info@myexoticfruit.com</a>,
+      phone <a href="tel:01277 809810">+44&nbsp;01277&nbsp;809810</a>,
+      or visit our warehouse
+      <a href="https://maps.app.goo.gl/6iptGSnet5fAoUn28">
+        Unit 3, Oaklands Farm Estate, Goatsmoor Lane, Stock CM4 9RS
+      </a>.
+    </p>
+
+
+
+    <!-- contact form from ekm themselves, how kind! -->
+    <form action="index.asp?function=FORMMAIL" method="POST" class="contact-form">
+
+      <div class="contact-form-row">
+        <label for="name">Name: <span class="star">*</span></label><input name="Name" type="text" value=""
+          placeholder="Name">
+      </div>
+      <div class="contact-form-row">
+        <label for="email">Email address: <span class="star">*</span></label><input name="EmailAddress" type="email"
+          value="" placeholder="Email Address">
+      </div>
+      <div class="contact-form-row">
+        <label for="message">Message:</label><textarea name="Message" type="text" value=""
+          placeholder="Message"></textarea>
+      </div>
+      <div class="contact-form-row">
+        <!-- sitekey stolen from EKM, im sure thats fine... -->
+        <!-- !WIDGET! -->
+        <div class="g-recaptcha" data-sitekey="6Lc4A80sAAAAABRi3dMVxbGyjyQEPZnhjlum6r4r"></div>
+      </div>
+      <div class="contact-form-row" id="contact-form-submit">
+        <button type="submit">Send message</button>
+      </div>
+
+      <!-- HIDDEN -->
+      <input name="fieldorder" type="hidden" value="[Name],[EmailAddress],[Message]">
+      <input name="requiredfields" type="hidden" value="[Name],[EmailAddress]"> <input name="subject" type="hidden"
+        value="Email enquiry from your website">
+    </form>
+  </section>
 </div>
+
+$end-body^
+
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+<!-- very silly script, copies the result of captcha into the form when submitted -->
+<script>
+  (() => {
+    const RESPONSE_NAME = "g-recaptcha-response";
+    let form;
+    let hiddenInput;
+
+    function initialise() {
+      const blocker = document.querySelector("style-blocker");
+
+      form = blocker?.shadowRoot?.querySelector("form.contact-form");
+
+      if (!form) return false;
+
+      // Create the input inside the actual form.
+      hiddenInput = form.querySelector(
+        `input[type="hidden"][name="${RESPONSE_NAME}"]`
+      );
+
+      if (!hiddenInput) {
+        hiddenInput = document.createElement("input");
+        hiddenInput.type = "hidden";
+        hiddenInput.name = RESPONSE_NAME;
+        form.appendChild(hiddenInput);
+      }
+
+      function syncCaptchaToken() {
+        const response = document.querySelector(
+          `textarea[name="${RESPONSE_NAME}"]`
+        );
+
+        if (response && hiddenInput.value !== response.value) {
+          hiddenInput.value = response.value;
+        }
+      }
+
+      form.addEventListener("submit", syncCaptchaToken, true);
+
+      syncCaptchaToken();
+      setInterval(syncCaptchaToken, 200);
+
+      console.log("EKM CAPTCHA integration initialised.");
+      return true;
+    }
+
+    if (!initialise()) {
+      const initTimer = setInterval(() => {
+        if (initialise()) {
+          clearInterval(initTimer);
+        }
+      }, 250);
+    }
+  })();
+</script>

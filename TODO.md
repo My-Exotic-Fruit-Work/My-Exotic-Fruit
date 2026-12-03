@@ -8,15 +8,12 @@
       - luke
   - Trade buyers
     - Book a sales call button
-    - Ask AI "we are a specialist fruit company offering B2B services, tell us what we should put on a page intended for our business buyers"
     - Trade accounts [here](https://youraccount.28.ekm.net/admin/features/#/ViewFeature/trade-discounts/Install)
       - Discounts
       - Minimum spend of 250
     - Button to create trade account
     - Huge quantities of single items are ideal
-    - Advertise companies we sell for (a LOT)
-      - This means asking nicely if we are allowed to say so
-        - Remind sharon to ask if allowed to include logos
+    - Ask our buddies nicely if we can show their logo on our site
       - List can be found at [link for self](<../../Documents/new website/buyers.txt>)
     - Get customer testemonials
   - Guest amenity
