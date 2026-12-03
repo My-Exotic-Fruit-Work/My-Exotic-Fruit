@@ -60,6 +60,8 @@ body {
   --side-block-width: 95%;
   --hero-block-width: 95%;
 
+  --promo-text-width: 90%;
+
   --split-width: 98%;
 
   --flex: grid;
@@ -81,6 +83,8 @@ body {
   --logo-grid-span: 90%;
 
   @media (min-width: 1300px) {
+    --promo-text-width: 70%;
+
     --title-content-margin: 30%;
 
     --split-width: 48%;
