@@ -161,36 +161,28 @@ body {
 
   .button,
   button {
-    text-decoration: none;
+    border: 1px solid #222;
+    background-color: black;
+    transition: all 0.3s ease;
 
-    border-radius: 30px;
-    background-color: var(--green);
-    color: white;
-
-    padding-inline: 30px;
-    padding-block: 10px;
+    padding: 10px 30px;
 
     display: inline-flex;
     align-items: center;
 
-    border: none;
-    font: inherit;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(16px, 2vw, 18px);
 
     margin-top: 16px;
 
-    &::after {
-      content: "→";
-      margin-left: 10px;
-
-      transition: margin-left 0.3s;
-    }
-
-    &:hover::after {
-      margin-left: 15px;
-    }
+    text-decoration: none;
+    color: white;
 
     &:hover {
       cursor: pointer;
+      background: none;
+
+      color: #222;
     }
   }
 
@@ -262,12 +254,5 @@ body {
 
   .green-text {
     color: var(--light-green);
-  }
-
-
-  .clear-bg {
-    background: none;
-    color: black;
-    border: 2px solid black;
   }
 }
