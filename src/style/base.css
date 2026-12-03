@@ -78,8 +78,6 @@ body {
   --story-width: 95%;
   --story-margin: 0;
 
-  --promo-icon-z: -2;
-
   --logo-grid-span: 90%;
 
   @media (min-width: 1300px) {
@@ -96,8 +94,6 @@ body {
     --split-left: 1px solid var(--grey-tint);
     --split-top: none;
     --split-padding: 0;
-
-    --promo-icon-z: inherit;
 
     --story-width: 50%;
     --story-margin: 15%;
@@ -195,10 +191,6 @@ body {
     align-items: center;
   }
 
-  .green-bg {
-    background-color: var(--light-green);
-  }
-
   .centered {
     justify-content: center;
     align-items: center;
@@ -229,30 +221,5 @@ body {
         animation: shake 0.4s;
       }
     }
-  }
-
-  .tint {
-    &::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      backdrop-filter: blur(2px);
-      background: var(--light-grey-tint);
-    }
-
-    overflow: hidden;
-  }
-
-  .grey-tint::before {
-    background: var(--grey-tint);
-  }
-
-  .green-tint::before {
-    background: var(--light-green-tint);
-  }
-
-  .green-text {
-    color: var(--light-green);
   }
 }

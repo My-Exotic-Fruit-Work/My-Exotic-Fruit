@@ -4,8 +4,11 @@
   display: var(--flex);
   gap: 32px;
 
+  color: white;
+
   >div {
     position: relative;
+    overflow: hidden;
 
     display: flex;
     align-items: center;
@@ -15,16 +18,21 @@
 
     padding-block: 16px;
 
-    border-radius: 10px;
-    box-shadow: 10px 10px 25px black;
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: rgba(0, 0, 0, 0.4);
+    }
 
     >div {
       padding: 0 32px;
-      max-width: var(--split-width);
+      max-width: 70%;
     }
 
     .icon {
-      max-width: calc(var(--split-width) - 32px);
+      max-width: 100%;
       object-fit: contain;
 
       position: absolute;
@@ -32,7 +40,7 @@
       top: 50%;
       transform: translateY(-50%);
 
-      z-index: var(--promo-icon-z);
+      z-index: -2;
     }
   }
 }
