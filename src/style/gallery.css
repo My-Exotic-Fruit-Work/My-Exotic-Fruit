@@ -15,7 +15,7 @@
 
     gap: 16px;
 
-    > * {
+    >* {
       text-align: center;
       max-width: var(--gallery-image-width);
       width: var(--gallery-image-width);
@@ -25,6 +25,13 @@
       &:hover {
         transform: scale(1.1);
       }
+    }
+
+    .wide {
+      max-width: var(--wide-gallery-width);
+      width: var(--wide-gallery-width);
+
+      padding-inline: 10vw;
     }
   }
 }

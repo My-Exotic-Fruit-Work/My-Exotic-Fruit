@@ -72,6 +72,7 @@ body {
   --font-size: 16px;
 
   --gallery-image-width: 40vw;
+  --wide-gallery-width: 80vw;
 
   --split-left: none;
   --split-top: 1px solid var(--grey-tint);
@@ -93,7 +94,9 @@ body {
     --flex: flex;
     --grid: grid;
     --title-padding: 112px;
+
     --gallery-image-width: 240px;
+    --wide-gallery-width: 50vw;
 
     --split-left: 1px solid var(--grey-tint);
     --split-top: none;
@@ -134,6 +137,10 @@ body {
     +* {
       margin-block-start: 8px;
     }
+  }
+
+  span {
+    font-size: clamp(12px, 2vw, 14px);
   }
 
   font-family: "Figtree",
