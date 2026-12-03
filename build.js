@@ -153,5 +153,3 @@ if (!changedFile) {
 else {
   recompileFile(getFile(changedFile));
 }
-
-execSync("node build-embed");
