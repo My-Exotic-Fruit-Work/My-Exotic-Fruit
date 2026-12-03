@@ -1,0 +1,53 @@
+.\$logo-grid {
+  text-align: center;
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, min(160px, 35vw));
+
+    justify-content: center;
+    align-items: center;
+
+    /* i really like powers of 2, they are cool looking numbers */
+    gap: 64px;
+
+    margin: auto;
+    max-width: var(--logo-grid-span);
+
+    >* {
+      justify-content: center;
+    }
+
+    .card {
+      &:hover {
+        >div {
+          transform: rotateY(180deg);
+        }
+      }
+
+      /* needs the div to rotate for hovering to work smooth :pensive: */
+      div {
+        position: relative;
+        display: flex;
+        align-items: center;
+
+        padding: 8px;
+        aspect-ratio: 1/1;
+
+        transition: transform 0.5s;
+        transform-style: preserve-3d;
+
+        >* {
+          backface-visibility: hidden;
+        }
+
+        .back {
+          /* we want it centered on the logo */
+          position: absolute;
+          inset: 0;
+          transform: rotateY(180deg);
+        }
+      }
+    }
+  }
+}

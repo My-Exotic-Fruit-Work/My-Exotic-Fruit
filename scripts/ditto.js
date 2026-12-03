@@ -5,8 +5,8 @@ function fixBody(file, script, files) {
     ditto^
   */
   return file.body.replace(
-    /[\s]*\$ditto(.*?)[\s]*ditto\^/gs, 
-    (_, content) => content + content
+    /\s*\$ditto(?:\*(\d+))?(.*?)\s*ditto\^/gs,
+    (_, count, content) => content.repeat(Number(count) || 2)
   );
 }
 

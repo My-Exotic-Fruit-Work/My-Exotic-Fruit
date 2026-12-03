@@ -80,6 +80,8 @@ body {
 
   --promo-icon-z: -2;
 
+  --logo-grid-span: 90%;
+
   @media (min-width: 1300px) {
     --title-content-margin: 30%;
 
@@ -98,7 +100,9 @@ body {
     --promo-icon-z: inherit;
 
     --story-width: 50%;
-    --story-margin: 15%
+    --story-margin: 15%;
+
+    --logo-grid-span: 70%;
   }
 
   margin: auto;
