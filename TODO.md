@@ -13,7 +13,42 @@
     - Ask our buddies nicely if we can show their logo on our site
       - List can be found at [link for self](<../../Documents/new website/buyers.txt>)
     - Get customer testemonials
-  - Guest amenity
+  - Guest amenity (OR Luxury hospitality provisioning service)
+    - Bespoke presentation/Exceptional produce/Multiple applications/A single supplier 
+    - We work with;
+      - The best hotels 
+      - Luxury cruise liners 
+      - Private aviation caterers
+      - Airline lounges 
+      - Private members clubs 
+      - Serviced residences 
+      - Private shopping lounges 
+      - Luxury wellness resorts and spas 
+      - Yacht provisioning companies 
+      - Luxury rail operators 
+    - Blurb about what we offer 
+    - Wooden box  - at least two pages. Might be more. 
+    - Fruit 
+      - Conventional and exotic 
+      - luxury
+      - branded 
+    - Nuts, dates and dried fruits 
+    - Chocolate 
+    - Pate de fruit 
+      - Coming soon 
+    - Biscuits and Cookies
+      - Coming soon 
+    - Drinks 
+    - Japanese fruit juice 
+    - Flowers 
+    - Our services 
+    - Signature Welcome amenity 
+    - Daily replenishments 
+    - Mini-bar
+    - Nuts for your bars 
+    - Breadfruit buffet nuts and dried fruits
+    - Delivery schedule 
+    - Brands who trust us
   - Seasonal products page?
 - Data mining
     - What do customers generally do
