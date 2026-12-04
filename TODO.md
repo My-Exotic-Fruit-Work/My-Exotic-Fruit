@@ -10,7 +10,6 @@
     - Trade accounts [here](https://youraccount.28.ekm.net/admin/features/#/ViewFeature/trade-discounts/Install)
       - Discounts
       - Minimum spend of 250
-    - Huge quantities of single items are ideal
     - Ask our buddies nicely if we can show their logo on our site
       - List can be found at [link for self](<../../Documents/new website/buyers.txt>)
     - Get customer testemonials

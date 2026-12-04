@@ -633,89 +633,6 @@
         [ekm:nested_if]
         iftype="EQUALS";
         ifvalue="[counter]";
-        ifvalue2="28";
-        ifthen="
-      </div>
-    </div>
-
-    <section class="two-promo-grid-section container l-margin-top-d l-margin-top-m">
-      <div class="promo-grid-item">
-        <div class="promo-grid-item-image">
-          <img
-            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/E.webp"
-            alt>
-        </div>
-
-        <div class="promo-grid-item-content">
-          <div class="section-title light-text">
-            Our favourite recipes
-          </div>
-
-          [ekm:nested_element]
-          show="yes";
-          allowed_types="html";
-          element_reference="[ekm:categoryid][/ekm:categoryid]_recipe_text";
-          edit_button="yes";
-          element_name_default="Promo Grid Item Paragraph";
-          output_default="
-          <p>
-            We recommend kent mangoes, they can be used to make
-            <a title="Lamb and mango curry - recipe" href="https://www.bbcgoodfood.com/recipes/lamb-mango-curry"
-              target="_blank" rel="noopener" class="light-text underline">this</a>
-            hearty lamb and mango curry;
-            <a title="Mango and coconut trifles - recipe"
-              href="https://www.bbcgoodfood.com/recipes/mango-coconut-trifles" target="_blank" rel="noopener"
-              class="light-text underline">
-              these
-            </a>
-            delightful mango and coconut trifles, and
-            <a title="Mango sorbet - recipe" href="https://www.bbcgoodfood.com/recipes/mango-sorbet" target="_blank"
-              rel="noopener" class="light-text underline">this</a>
-            heavenly mango sorbet, the perfect summer treat!
-          </p>
-
-          <div class="btn light"><a href="">Buy kent mangoes</a></div>
-          ";
-          [/ekm:nested_element]
-        </div>
-      </div>
-
-      <div class="promo-grid-item">
-        <div class="promo-grid-item-image">
-          <img
-            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/F.webp"
-            alt>
-        </div>
-
-        <div class="promo-grid-item-content">
-          [ekm:nested_element]
-          show="yes";
-          allowed_types="html";
-          element_reference="[ekm:categoryid][/ekm:categoryid]_footer_promo_2";
-          edit_button="yes";
-          element_name_default="Promo Grid Item Paragraph";
-          output_default="
-          <div class="section-title light-text">
-            Title
-          </div>
-          <p>maybe link a video</p>
-          <div class="btn light"><a href="">Click</a></div>
-          ";
-          [/ekm:nested_element]
-        </div>
-      </div>
-    </section>
-
-    <div class="category-products">
-      <div
-        class="flex-grid prod-list flex-align-start flex-wrap-wrap category-prod-list l-padding-top-d l-padding-top-m">
-        ";
-        ifelse="";
-        [/ekm:nested_if]
-
-        [ekm:nested_if]
-        iftype="EQUALS";
-        ifvalue="[counter]";
         ifvalue2="12";
         ifthen="
       </div>
@@ -866,6 +783,74 @@
       </div>
 
     </div>
+
+    <section class="two-promo-grid-section container l-margin-top-d l-margin-top-m">
+      <div class="promo-grid-item">
+        <div class="promo-grid-item-image">
+          <img
+            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/E.webp"
+            alt>
+        </div>
+
+        <div class="promo-grid-item-content">
+          <div class="section-title light-text">
+            Our favourite recipes
+          </div>
+
+          [ekm:nested_element]
+          show="yes";
+          allowed_types="html";
+          element_reference="[ekm:categoryid][/ekm:categoryid]_recipe_text";
+          edit_button="yes";
+          element_name_default="Promo Grid Item Paragraph";
+          output_default="
+          <p>
+            We recommend kent mangoes, they can be used to make
+            <a title="Lamb and mango curry - recipe" href="https://www.bbcgoodfood.com/recipes/lamb-mango-curry"
+              target="_blank" rel="noopener" class="light-text underline">this</a>
+            hearty lamb and mango curry;
+            <a title="Mango and coconut trifles - recipe"
+              href="https://www.bbcgoodfood.com/recipes/mango-coconut-trifles" target="_blank" rel="noopener"
+              class="light-text underline">
+              these
+            </a>
+            delightful mango and coconut trifles, and
+            <a title="Mango sorbet - recipe" href="https://www.bbcgoodfood.com/recipes/mango-sorbet" target="_blank"
+              rel="noopener" class="light-text underline">this</a>
+            heavenly mango sorbet, the perfect summer treat!
+          </p>
+
+          <div class="btn light"><a href="">Buy kent mangoes</a></div>
+          ";
+          [/ekm:nested_element]
+        </div>
+      </div>
+
+      <div class="promo-grid-item">
+        <div class="promo-grid-item-image">
+          <img
+            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/F.webp"
+            alt>
+        </div>
+
+        <div class="promo-grid-item-content">
+          [ekm:nested_element]
+          show="yes";
+          allowed_types="html";
+          element_reference="[ekm:categoryid][/ekm:categoryid]_footer_promo_2";
+          edit_button="yes";
+          element_name_default="Promo Grid Item Paragraph";
+          output_default="
+          <div class="section-title light-text">
+            Title
+          </div>
+          <p>maybe link a video</p>
+          <div class="btn light"><a href="">Click</a></div>
+          ";
+          [/ekm:nested_element]
+        </div>
+      </div>
+    </section>
     ';
     output_options_start='
     <div class="shopui-product-variant-preview">
