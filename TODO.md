@@ -15,8 +15,8 @@
     - Get customer testemonials
   - Guest amenity
   - Seasonal products page?
-- Accounts
-  - Data mining (very general, narrow down)
+- Data mining
+    - What do customers generally do
 - Home page changes:
   - Rotate 3 header boxes per season
     - Keep "gifts" as one of the 3 header boxes
