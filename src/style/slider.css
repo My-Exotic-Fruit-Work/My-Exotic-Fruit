@@ -1,0 +1,64 @@
+.\$slider {
+  overflow: hidden;
+
+  .\$slider-extended {
+    display: flex;
+    width: 100%;
+
+    >.slider-items {
+      flex: 0 0 100%;
+      position: relative;
+
+      .slider-content {
+        transition: transform 0.3s;
+
+        padding-inline: 50px;
+        text-align: center;
+      }
+
+      .slider-arrows {
+        position: absolute;
+        top: -10%;
+        width: 100%;
+        gap: 20px;
+        display: flex;
+        justify-content: right;
+        z-index: 1;
+        user-select: none;
+
+        label {
+          cursor: pointer;
+          opacity: .7;
+
+          input {
+            display: none;
+          }
+
+          span {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            width: 26px;
+            height: 26px;
+            border: 2px solid #222;
+            border-radius: 50%;
+
+            &::after {
+              content: "";
+              width: 8px;
+              height: 8px;
+              border-top: 2px solid #222;
+              border-right: 2px solid #222;
+              transform: translateX(-2px) rotate(45deg);
+            }
+          }
+
+          &:first-child span::after {
+            transform: translateX(2px) rotate(-135deg);
+          }
+        }
+      }
+    }
+  }
+}
