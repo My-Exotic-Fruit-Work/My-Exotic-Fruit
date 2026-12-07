@@ -98,7 +98,6 @@
   - Pop up for newsletter when purchasing
   - Live chat
   - Figure out discount codes
-  - [Trustpilot widget in header](https://businessapp.b2b.trustpilot.com/trustbox/)
 - External:
   - Invoice script:
     - Track when whats bought
