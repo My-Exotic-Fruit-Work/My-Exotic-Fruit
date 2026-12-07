@@ -26,13 +26,6 @@
         transform: scale(1.1);
       }
     }
-
-    .wide {
-      max-width: var(--wide-gallery-width);
-      width: var(--wide-gallery-width);
-
-      padding-inline: 20px;
-    }
   }
 }
 

@@ -187,3 +187,4 @@ Where the component in `header.html` is:
   - It isnt mentioned yet in the readme
   - Entire site embed in a frame, like iframe, but not scrolling separately
   - Make build embed not require external requests to style sheets/images
+- give scripts different priorities
