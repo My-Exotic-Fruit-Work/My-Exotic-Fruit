@@ -72,7 +72,7 @@ body {
   --font-size: 16px;
 
   --gallery-image-width: 40vw;
-  --wide-gallery-width: 80vw;
+  --wide-gallery-width: 200px;
 
   --split-left: none;
   --split-top: 1px solid var(--grey-tint);
@@ -96,7 +96,7 @@ body {
     --title-padding: 112px;
 
     --gallery-image-width: 240px;
-    --wide-gallery-width: 50vw;
+    --wide-gallery-width: 600px;
 
     --split-left: 1px solid var(--grey-tint);
     --split-top: none;

@@ -31,7 +31,7 @@
       max-width: var(--wide-gallery-width);
       width: var(--wide-gallery-width);
 
-      padding-inline: 10vw;
+      padding-inline: 20px;
     }
   }
 }
