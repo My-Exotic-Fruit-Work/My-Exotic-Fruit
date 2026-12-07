@@ -53,7 +53,6 @@
 - Data mining
     - What do customers generally do
 - Home page changes:
-  - Rotate 3 header boxes per season
     - Keep "gifts" as one of the 3 header boxes
 - Category page changes:
   - Out of stock to bottom
@@ -62,27 +61,21 @@
       - Instagram videos in categories
       - Recipes in categories
       - Anything trendy
-    - Jack's pick of the week (on automatic rotation / newest product)
     - Advertising to people to make videos
       - trending videos 1 side then "join the trend" with a link to buy
   - advertise that good posts get discounts
-- Decorate depending on season
-  - General page decoration eg. tinsel for christmas, bats for halloween
 - Finishing touches:
   - Maybe better sorting of products in categories? manual perhaps
   - Searching for products by month/continent/country
   - Re-sort products into categories
     - Ensure products are shown in parent categories
   - Decide on footer tabs
-  - Make payment work on site
   - Minimum spend
   - Shipping integration
   - Integrated email backend
   - Quick email options:
     - Part dispatch
     - 3 day delay
-  - Negotiate cost of higher tier
-  - Figure out why style doesn't load for Colin (maybe fixed)
   - Button at checkout asking if they're happy with substitutions
   - Fixing products:
     - Add email about stock box always
@@ -98,11 +91,30 @@
   - Pop up for newsletter when purchasing
   - Live chat
   - Figure out discount codes
-- External:
-  - Invoice script:
-    - Track when whats bought
-    - Fix it recaching products without removing the old cache
-  - Product advertising:
-    - Check most clicked products
-    - Keep up to date on trending products
-    - Advertising health benefits, eg. kissabel apples for skin
+
+### External
+- Invoice script:
+  - Track when whats bought
+  - Fix it recaching products without removing the old cache
+- Product advertising:
+  - Check most clicked products
+  - Keep up to date on trending products
+  - Advertising health benefits, eg. kissabel apples for skin
+
+### Continual
+- Rotate 3 header boxes per season
+- Decorate depending on season
+  - General page decoration eg. tinsel for christmas, bats for halloween
+- Jack's pick of the week (on automatic rotation / newest product)
+- Show trendy stuff on home page and in its respective categories
+
+### Ask Colin
+- what logos can we use
+  - trade customer testimonials
+- images we need - 123rf?
+- categories, more/less, sorted well?
+- removing products
+- upgrading tier - needed for trade accounts and > 150k revenue
+- setting up payment
+- writing product summaries
+- reviewing seasonality
