@@ -18,7 +18,6 @@
     margin-block: 16px;
 
     border: 1px solid var(--grey-tint);
-    border-radius: 5px;
   }
 
   textarea {
