@@ -14,6 +14,8 @@ function fixBody(file, script, files) {
     var i = 0;
     const blockCount = blocks.length - 1;
 
+    if (blockCount > 99) throw "Change the code in createFiles to allow more than 100 values";
+
     for (const block of blocks) {
       const leftTarget = i == 0 ? blockCount : i - 1;
       const rightTarget = i == blockCount ? 0 : i + 1;
