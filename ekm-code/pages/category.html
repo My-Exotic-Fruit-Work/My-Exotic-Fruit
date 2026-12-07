@@ -145,42 +145,36 @@
   image_height="auto";
 
   output_start="
-  <div class="category-description">
-    <div class="category-description-wrapper container">
-      <h1 class="category-title">
-        [name]
-      </h1>
+  <section class="mid-category-wrapper xxl-padding-top-m xxl-padding-top-d container">
+    <h1 class="category-title l-padding-btm-d l-padding-btm-m">
+      [name]
+    </h1>
 
-      <div class="category-promo-box black-text l-margin-btm-m l-margin-btm-d">
-        [description]
-      </div>
+    <div class="category-splider-[id] splide">
+      <div class="splide__track">
+        <ul class="splide__list mid-category-container">
+          <li class="hide-errors">";
+            output_row_start="";
+            output_column_start="";
+            output_item="
+          </li>
+          <li class="visible splide__slide hp-category-[nested_counter] hp-category">
+            <div class="hp-category-img-[nested_counter] hp-category-img">
+              [nested_image]
+            </div>
 
-      <div class="category-splider-[id] splide">
-        <div class="splide__track">
-          <ul class="splide__list mid-category-container">
-            <li class="hide-errors">";
-              output_row_start="";
-              output_column_start="";
-              output_item="
-            </li>
-            <li class="visible splide__slide hp-category-[nested_counter] hp-category">
-              <div class="hp-category-img-[nested_counter] hp-category-img">
-                [nested_image]
-              </div>
-
-              <div class="body-text dark-text center-text s-margin-top-d s-margin-top-m">
-                [nested_name]
-              </div>
-            </li>
-            <li class="hide-errors">";
-              output_column_end="";
-              output_row_end="";
-              output_end="</li>
-          </ul>
-        </div>
+            <div class="body-text dark-text center-text s-margin-top-d s-margin-top-m">
+              [nested_name]
+            </div>
+          </li>
+          <li class="hide-errors">";
+            output_column_end="";
+            output_row_end="";
+            output_end="</li>
+        </ul>
       </div>
     </div>
-  </div>
+  </section>
   <script>
     document.addEventListener("DOMContentLoaded", function () {
       // Initialises the category promo slider
