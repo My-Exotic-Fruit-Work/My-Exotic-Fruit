@@ -1,9 +1,8 @@
 const fs = require("fs");
 const path = require("path");
 
-const { execSync } = require("child_process");
-
 const changedFile = process.argv[2];
+const workspaceDir = process.argv[3];
 
 const HEADER_TERMINATOR = "$end-head^";
 const BODY_TERMINATOR = "$end-body^";
@@ -147,9 +146,10 @@ function applyClean(fileContent, file) {
   return fileContent.replaceAll(/[\s]*\$[^^]*\^[\s]/gm, "");
 }
 
+console.log("recompiling")
 if (!changedFile) {
   recompileProject();
 }
 else {
-  recompileFile(getFile(changedFile));
+  recompileFile(getFile(changedFile.replace(workspaceDir + "/", "")));
 }

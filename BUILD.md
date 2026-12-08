@@ -179,6 +179,7 @@ Where the component in `header.html` is:
 ```
 
 ### TODO
+- Update WebStorm file watcher script (vsc is better anyway tbf)
 - applyPost and clean arent documented
 - SPEED
 - createFiles isnt documented (or even used)
