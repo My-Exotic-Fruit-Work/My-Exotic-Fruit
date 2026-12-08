@@ -1,11 +1,14 @@
 # TODO
 - Make the following pages:
   - About us
-    - Still missing people on meet the team:
-      - les
-      - Angela
-    - Missing quotes from:
-      - luke
+    - Meet the team
+      - pictures, everyone holding a piece of fruit
+      - job titles
+      - Still missing people on meet the team:
+        - les
+        - Angela
+      - Missing quotes from:
+        - luke
   - Trade buyers
     - Trade accounts [here](https://youraccount.28.ekm.net/admin/features/#/ViewFeature/trade-discounts/Install)
       - Discounts
@@ -13,6 +16,7 @@
     - Ask our buddies nicely if we can show their logo on our site
       - List can be found at [link for self](<../../Documents/new website/buyers.txt>)
     - Get customer testemonials
+      - The colombian embassy email
   - Guest amenity (OR Luxury hospitality provisioning service)
     - Bespoke presentation/Exceptional produce/Multiple applications/A single supplier 
     - We work with;
@@ -99,7 +103,9 @@
 - Product advertising:
   - Check most clicked products
   - Keep up to date on trending products
-  - Advertising health benefits, eg. kissabel apples for skin
+  - Advertising health benefits
+  - Look at what videos did best - tags, theme, description, health benefits
+  - Look into whats driving purchases
 
 ### Continual
 - Rotate 3 header boxes per season
@@ -108,13 +114,8 @@
 - Jack's pick of the week (on automatic rotation / newest product)
 - Show trendy stuff on home page and in its respective categories
 
-### Ask Colin
-- what logos can we use
-  - trade customer testimonials
-- images we need - 123rf?
-- categories, more/less, sorted well?
-- removing products
-- upgrading tier - needed for trade accounts and > 150k revenue
-- setting up payment
-- writing product summaries
-- reviewing seasonality
+### Colin
+- Book a call
+- Cull products and get USPs
+- Categories photos/videos from Aimee
+- Once we launch, concerns/limitations
