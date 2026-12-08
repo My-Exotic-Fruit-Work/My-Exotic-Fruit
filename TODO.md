@@ -1,4 +1,5 @@
 # TODO
+- Don't embed pages, make them copy EKM styling
 - Make the following pages:
   - About us
     - Meet the team
