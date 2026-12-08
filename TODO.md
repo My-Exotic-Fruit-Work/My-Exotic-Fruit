@@ -31,7 +31,7 @@
       - Yacht provisioning companies 
       - Luxury rail operators 
     - Blurb about what we offer 
-    - Wooden box  - at least two pages. Might be more. 
+    - Wooden box - at least two pages. Might be more. 
     - Fruit 
       - Conventional and exotic 
       - luxury
