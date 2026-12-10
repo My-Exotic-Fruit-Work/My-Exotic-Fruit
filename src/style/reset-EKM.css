@@ -1,0 +1,21 @@
+.mef {
+
+  *,
+  ::before,
+  ::after {
+    box-sizing: initial;
+  }
+
+  h1,
+  h2 {
+    margin-bottom: revert;
+  }
+
+  /* todo: dumb */
+  input,
+  textarea {
+    font-size: clamp(12px, 2vw, 14px) !important;
+    font-family: "Figtree MEF",
+      sans-serif !important;
+  }
+}
