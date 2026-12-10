@@ -1,8 +1,14 @@
 # TODO
-- Don't embed pages, make them copy EKM styling
 - Shop in person page:
   - Chocolate room section or 2
   - Advertise events
+  - Sections:
+    - Chocolate room
+    - Events
+    - Japanese fruits
+    - Exotic fruits
+    - Organic produce
+    - Short FAQ/Contact us
 - About us:
   - Meet the team
     - pictures, everyone holding a piece of fruit

@@ -50,7 +50,7 @@ function compileCss(dir) {
     const filePath = path.join(dir, file);
 
     if (fs.statSync(filePath).isDirectory()) {
-      throw "Directory in style path, sorry, we wont let this slide...";
+      throw "Style folder contains directory, sorry, we wont let this slide...";
     } else {
       let content = fs.readFileSync(filePath).toString();
 
@@ -72,6 +72,7 @@ function compileCss(dir) {
 // we can then append the localLink after, making it "about-us/x/images/logo.jpg"
 function fixLocalLink(localLink, file) {
   if (!localLink) return "";
+  if (localLink.startsWith("#")) return localLink;
 
   const pagePath = path.dirname(path.relative(SRC_DIR, file));
   const resolvedPath = path.posix.normalize(path.posix.join(pagePath, localLink));
