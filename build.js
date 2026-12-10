@@ -147,7 +147,6 @@ function applyClean(fileContent, file) {
   return fileContent.replaceAll(/[\s]*\$[^^]*\^[\s]/gm, "");
 }
 
-console.log("recompiling")
 if (!changedFile) {
   recompileProject();
 }

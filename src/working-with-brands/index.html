@@ -8,7 +8,7 @@ $end-head^
 
     <h1 class="title">Working with brands</h1>
     <div class="title-content">
-      <p class="invert">
+      <p>
         Sourcing for brands, campaigns and photography.
         We partner with media agencies, creative
         studios and production houses to deliver
@@ -388,63 +388,5 @@ $end-head^
     </form>
   </section>
 </div>
-
-
-$end-body^
-
 <script src="https://www.google.com/recaptcha/api.js" async defer></script>
-
-<!-- very silly script, copies the result of captcha into the form when submitted -->
-<script>
-  (() => {
-    const RESPONSE_NAME = "g-recaptcha-response";
-    let form;
-    let hiddenInput;
-
-    function initialise() {
-      const blocker = document.querySelector("style-blocker");
-
-      form = blocker?.shadowRoot?.querySelector("form.contact-form");
-
-      if (!form) return false;
-
-      // Create the input inside the actual form.
-      hiddenInput = form.querySelector(
-        `input[type="hidden"][name="${RESPONSE_NAME}"]`
-      );
-
-      if (!hiddenInput) {
-        hiddenInput = document.createElement("input");
-        hiddenInput.type = "hidden";
-        hiddenInput.name = RESPONSE_NAME;
-        form.appendChild(hiddenInput);
-      }
-
-      function syncCaptchaToken() {
-        const response = document.querySelector(
-          `textarea[name="${RESPONSE_NAME}"]`
-        );
-
-        if (response && hiddenInput.value !== response.value) {
-          hiddenInput.value = response.value;
-        }
-      }
-
-      form.addEventListener("submit", syncCaptchaToken, true);
-
-      syncCaptchaToken();
-      setInterval(syncCaptchaToken, 200);
-
-      console.log("EKM CAPTCHA integration initialised.");
-      return true;
-    }
-
-    if (!initialise()) {
-      const initTimer = setInterval(() => {
-        if (initialise()) {
-          clearInterval(initTimer);
-        }
-      }, 250);
-    }
-  })();
-</script>
+$end-body^

@@ -1,71 +1,12 @@
 // A short script that converts each page into an embeddable page
 // It makes the page ignore external styling
-// however it requires the images/css to be hosted somewhere
-// divs that can be altered by js should be tagged with !WIDGET! in a comment above
-// and js that alters stuff, should be after the </html> tag! <3
-// todo: just embed css, no point redirecting it
+// requires the images to be hosted elsewhere
 
 const fs = require("fs");
 const path = require("path");
 
 const BASE_URL = "https://my-exotic-fruit.myexoticfruit.workers.dev/";
 const SRC_DIR = "build";
-
-const shadowScript =
-  `<script>
-  class StyleBlocker extends HTMLElement {
-    constructor() {
-      super();
-      this.attachShadow({ mode: "open" });
-    }
-
-    connectedCallback() {
-      const widgetClasses = $widgets^;
-
-      const widgets = widgetClasses
-        .map(className => this.embedWidget(className))
-        .filter(Boolean);
-
-      // move EVERYTHING (except external widgets) into the shadow realm 
-      // or smth idk https://matthewjamestaylor.com/style-blocker
-      [...this.childNodes].forEach(node => {
-        if (!widgets.includes(node)) {
-          this.shadowRoot.appendChild(node);
-        }
-      });
-
-      // we still want SOME swag
-      const cssFiles = this.getAttribute('css-files');
-      if (cssFiles) {
-          const arrCssFiles = cssFiles.split(',');
-          for(let i = 0; i < arrCssFiles.length; i++){
-              let link = document.createElement('link');
-              link.setAttribute('rel', 'stylesheet');
-              link.setAttribute('href', arrCssFiles[i]);
-              this.shadowRoot.appendChild(link);
-          }
-      }
-    }
-
-    embedWidget(className) {
-      const widget = this.querySelector("." + className);
-
-      if (!widget) return null;
-
-      const slot = document.createElement("slot");
-      slot.name = className;
-
-      widget.parentNode.replaceChild(slot, widget);
-
-      widget.slot = className;
-      this.appendChild(widget);
-
-      return widget;
-    }
-  }
-
-  customElements.define("style-blocker", StyleBlocker);
-</script>`
 
 fs.rmSync("embed-build", { recursive: true, force: true })
 
@@ -80,8 +21,6 @@ function embedAllFiles(dir) {
     }
   }
 }
-
-embedAllFiles(`./${SRC_DIR}`);
 
 function stripFile(filePath) {
   if (path.basename(filePath) !== "index.html") return;
@@ -101,7 +40,29 @@ function stripFile(filePath) {
 
   const output = filePath.replace(SRC_DIR, "embed-build");
   fs.mkdirSync(path.dirname(output), { recursive: true })
-  fs.writeFileSync(output, applyShadow(content));
+  fs.writeFileSync(output, content.split("<body>")[1].split("</body>")[0]);
+}
+
+// outputs all the css as a single file, assumes that no 2 css files cause any conflicts
+function compileCss(dir) {
+  let css = "";
+  for (const file of fs.readdirSync(dir)) {
+    const filePath = path.join(dir, file);
+
+    if (fs.statSync(filePath).isDirectory()) {
+      throw "Directory in style path, sorry, we wont let this slide...";
+    } else {
+      let content = fs.readFileSync(filePath).toString();
+
+      content = content.replaceAll(/url\s*\(\s*"([^":]*)"\)/g, (match, captured) => {
+        return match.replace(captured, fixLocalLink(captured, filePath))
+      });
+
+      css += `\n${content}`;
+    }
+  }
+  fs.writeFileSync("embed-build/compiled.css", css);
+  fs.writeFileSync("embed-build/compiled-css.html", `<style>\n${css}\n</style>`);
 }
 
 // local link will be in the form "../images/logo.jpg"
@@ -110,46 +71,13 @@ function stripFile(filePath) {
 // if a ref has a "../" then we make the link "about-us/x"
 // we can then append the localLink after, making it "about-us/x/images/logo.jpg"
 function fixLocalLink(localLink, file) {
-    if (!localLink) return "";
+  if (!localLink) return "";
 
-    const pagePath = path.dirname(path.relative(SRC_DIR, file));
-    const resolvedPath = path.posix.normalize(path.posix.join(pagePath, localLink));
+  const pagePath = path.dirname(path.relative(SRC_DIR, file));
+  const resolvedPath = path.posix.normalize(path.posix.join(pagePath, localLink));
 
-    return new URL(resolvedPath, BASE_URL).href;
+  return new URL(resolvedPath, BASE_URL).href;
 }
 
-function applyShadow(content) {
-  let cssFiles = [];
-
-  // matches <link rel="stylesheet" href="../style/base.css">
-  const styles = content
-    .matchAll(/<\s*link\s*rel\s*=\s*"stylesheet"\s*href\s*=\s*"([^"]*)"\s*>/g)
-  for (const match of styles) {
-    cssFiles.push(match[1]);
-  }
-
-  const cssFileData = cssFiles.length > 0
-    ? ` css-files="${cssFiles.join(",")}"`
-    : "";
-
-  const body = content
-    .split("<body>")[1]
-    .split("</body>")[0];
-
-  return `<style-blocker${cssFileData}>
-${body}
-</style-blocker>
-${addScripts(content)}`
-}
-
-function addScripts(content) {
-  const widgets = [...content.matchAll(
-    /* magical regex, matches:
-    <!-- !WIDGET! -->
-    <[anything except >]class="widget_name"*/
-    /<!--\s*!WIDGET!\s*-->\s*<[^>]*class\s*=\s*"([^"\s]*)[^"]*"/g
-  )].map(match => match[1]);
-
-  return content.split("</html>")[1]
-    + shadowScript.replace("$widgets^", JSON.stringify(widgets));
-}
+embedAllFiles(`./${SRC_DIR}`);
+compileCss(`./${SRC_DIR}/style/`);
