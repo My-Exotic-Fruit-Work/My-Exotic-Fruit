@@ -206,6 +206,17 @@ body {
     text-align: center;
   }
 
+  .icon {
+    display: flex;
+    align-items: center;
+
+    img {
+      padding-inline: 10px;
+      max-width: 50px;
+      max-height: 50px;
+    }
+  }
+
   .logos {
     display: flex;
     justify-content: center;

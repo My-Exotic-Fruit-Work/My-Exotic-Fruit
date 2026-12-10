@@ -57,6 +57,7 @@ function getAllFiles(dir) {
   return files;
 }
 
+// todo: this is called every time, even if recompiling a single file...
 const FILES = getAllFiles("src");
 
 const SCRIPTS = fs.readdirSync("./scripts")

@@ -4,8 +4,6 @@
   display: var(--flex);
   gap: 32px;
 
-  color: white;
-
   >div {
     position: relative;
     overflow: hidden;
@@ -27,6 +25,8 @@
     }
 
     >div {
+      filter: invert(1);
+
       margin-left: 5%;
       max-width: var(--promo-text-width);
     }

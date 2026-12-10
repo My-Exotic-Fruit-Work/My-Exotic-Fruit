@@ -1,5 +1,5 @@
 .\$slider {
-  overflow: hidden;
+  overflow-x: clip;
 
   .\$slider-extended {
     display: flex;
@@ -14,6 +14,12 @@
 
         padding-inline: 50px;
         text-align: center;
+
+        img {
+          width: 100%;
+          aspect-ratio: 1 / 1;
+          object-fit: cover;
+        }
       }
 
       .slider-arrows {
