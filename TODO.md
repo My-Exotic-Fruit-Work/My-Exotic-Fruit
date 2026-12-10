@@ -1,42 +1,44 @@
 # TODO
 - Don't embed pages, make them copy EKM styling
-- Make the following pages:
-  - About us
-    - Meet the team
-      - pictures, everyone holding a piece of fruit
-      - job titles
-      - Still missing people on meet the team:
-        - les
-        - Angela
-      - Missing quotes from:
-        - luke
-  - Trade buyers
-    - Trade accounts [here](https://youraccount.28.ekm.net/admin/features/#/ViewFeature/trade-discounts/Install)
-      - Discounts
-      - Minimum spend of 250
-    - Ask our buddies nicely if we can show their logo on our site
-      - List can be found at [link for self](<../../Documents/new website/buyers.txt>)
-    - Get customer testemonials
-      - The colombian embassy email
-  - Guest amenity (OR Luxury hospitality provisioning service)
-    - Nuts, dates and dried fruits 
-    - Chocolate 
-    - Pate de fruit 
-      - Coming soon 
-    - Biscuits and Cookies
-      - Coming soon 
-    - Drinks 
-    - Japanese fruit juice 
-    - Flowers 
-    - Our services 
-    - Signature Welcome amenity 
-    - Daily replenishments 
-    - Mini-bar
-    - Nuts for your bars 
-    - Breadfruit buffet nuts and dried fruits
-    - Delivery schedule 
-    - Brands who trust us
-  - Seasonal products page?
+- Shop in person page:
+  - Chocolate room section or 2
+  - Advertise events
+- About us:
+  - Meet the team
+    - pictures, everyone holding a piece of fruit
+    - job titles
+    - Still missing people on meet the team:
+      - les
+      - Angela
+    - Missing quotes from:
+      - luke
+- Trade buyers
+  - Trade accounts [here](https://youraccount.28.ekm.net/admin/features/#/ViewFeature/trade-discounts/Install)
+    - Discounts
+    - Minimum spend of 250
+  - Ask our buddies nicely if we can show their logo on our site
+    - List can be found at [link for self](<../../Documents/new website/buyers.txt>)
+  - Get customer testemonials
+    - The colombian embassy email
+- Guest amenity (OR Luxury hospitality provisioning service)
+  - Nuts, dates and dried fruits 
+  - Chocolate 
+  - Pate de fruit 
+    - Coming soon 
+  - Biscuits and Cookies
+    - Coming soon 
+  - Drinks 
+  - Japanese fruit juice 
+  - Flowers 
+  - Our services 
+  - Signature Welcome amenity 
+  - Daily replenishments 
+  - Mini-bar
+  - Nuts for your bars 
+  - Breadfruit buffet nuts and dried fruits
+  - Delivery schedule 
+  - Brands who trust us
+- Seasonal products page?
 - Data mining
     - What do customers generally do
 - Home page changes:
@@ -89,6 +91,7 @@
   - Advertising health benefits
   - Look at what videos did best - tags, theme, description, health benefits
   - Look into whats driving purchases
+- Quick way to view and edit products
 
 ### Continual
 - Rotate 3 header boxes per season

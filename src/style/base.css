@@ -179,6 +179,7 @@ body {
     font-size: clamp(16px, 2vw, 18px);
 
     margin-top: 16px;
+    margin-right: 20px;
 
     text-decoration: none;
     color: white;
