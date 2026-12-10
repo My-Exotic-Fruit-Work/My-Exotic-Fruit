@@ -114,6 +114,8 @@ body {
     font-family: "Figtree MEF", sans-serif;
     font-weight: 700;
     line-height: 1;
+
+    margin-bottom: revert;
   }
 
   h2 {
@@ -123,6 +125,8 @@ body {
     font-size: clamp(28px, 3vw, 32px);
     font-family: "Cormorant Garamond MEF", serif;
     font-weight: 300;
+
+    margin-bottom: revert;
   }
 
   h3 {
@@ -135,6 +139,8 @@ body {
     +* {
       margin-block-start: 8px;
     }
+
+    margin-bottom: revert;
   }
 
   span {

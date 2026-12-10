@@ -289,28 +289,14 @@ $end-head^
 
 
     <!-- contact form from ekm themselves, how kind! todo: doesnt send to trade@-->
-    <form action="index.asp?function=FORMMAIL" method="POST" class="contact-form">
-
-      <div class="contact-form-row">
-        <label for="name">Name: <span class="star">*</span></label><input name="Name" type="text" value=""
-          placeholder="Name">
-      </div>
-      <div class="contact-form-row">
-        <label for="email">Email address: <span class="star">*</span></label><input name="EmailAddress" type="email"
-          value="" placeholder="Email Address">
-      </div>
-      <div class="contact-form-row">
-        <label for="message">Message:</label><textarea name="Message" type="text" value=""
-          placeholder="Message"></textarea>
-      </div>
-      <div class="contact-form-row">
-        <!-- sitekey stolen from EKM, im sure thats fine... -->
-        <!-- !WIDGET! -->
-        <div class="g-recaptcha" data-sitekey="6Lc4A80sAAAAABRi3dMVxbGyjyQEPZnhjlum6r4r"></div>
-      </div>
-      <div class="contact-form-row" id="contact-form-submit">
-        <button type="submit">Send</button>
-      </div>
+    <!-- contact form from ekm themselves, how kind! -->
+    <form action="index.asp?function=FORMMAIL" method="POST">
+      <input name="Name" type="text" value="" placeholder="Name">
+      <input name="EmailAddress" type="email" value="" placeholder="Email Address">
+      <textarea name="Message" type="text" value="" placeholder="Message"></textarea>
+      <!-- sitekey stolen from EKM, im sure thats fine... -->
+      <div class="g-recaptcha" data-sitekey="6Lc4A80sAAAAABRi3dMVxbGyjyQEPZnhjlum6r4r"></div>
+      <button type="submit">Send</button>
 
       <!-- HIDDEN -->
       <input name="fieldorder" type="hidden" value="[Name],[EmailAddress],[Message]">
