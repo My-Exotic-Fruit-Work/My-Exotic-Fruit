@@ -23,6 +23,7 @@
   - Get customer testemonials
     - The colombian embassy email
 - Guest amenity (OR Luxury hospitality provisioning service)
+  - [Voice note transcript](<../../Documents/guest-amenity-transcript.txt>)
   - Nuts, dates and dried fruits 
   - Chocolate 
   - Pate de fruit 
