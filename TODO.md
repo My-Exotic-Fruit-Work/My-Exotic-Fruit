@@ -6,7 +6,6 @@
     - Chocolate room
     - Events
     - Japanese fruits
-    - Exotic fruits
     - Organic produce
     - Short FAQ/Contact us
 - About us:
