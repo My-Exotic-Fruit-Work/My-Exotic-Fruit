@@ -433,7 +433,7 @@ $end-head^
       </div>
       <div>
         <div class="logos">
-          <img src="../images/icons/shop.svg" alt="">
+          <img src="../images/icons/exotic-fruit.svg" alt="">
         </div>
         <h3>Cocktail bar</h3>
         <p>
@@ -455,5 +455,50 @@ $end-head^
     </div>
   </section>
 
+  <section class="$split">
+    <div class="$contact-form">
+      <h2 id="contact-us">Contact us</h2>
+      <p class="centered">
+        <a href="mailto:info@myexoticfruit.com" target="_blank">info@myexoticfruit.com</a>
+        |
+        <a href="tel:01277 809810">+44&nbsp;01277&nbsp;809810</a>
+        <br>
+        <a href="https://maps.app.goo.gl/6iptGSnet5fAoUn28">
+          Unit 3, Oaklands Farm Estate, Goatsmoor Lane,
+          Stock CM4 9RS
+        </a>
+      </p>
+
+      <!-- contact form from ekm themselves, how kind! -->
+      <form action="index.asp?function=FORMMAIL" method="POST">
+        <input name="Name" type="text" value="" placeholder="Name">
+        <input name="EmailAddress" type="email" value="" placeholder="Email Address">
+        <textarea name="Message" type="text" value="" placeholder="Message"></textarea>
+        <!-- sitekey stolen from EKM, im sure thats fine... -->
+        <div class="g-recaptcha" data-sitekey="6Lc4A80sAAAAABRi3dMVxbGyjyQEPZnhjlum6r4r"></div>
+        <button type="submit">Send</button>
+
+        <!-- HIDDEN -->
+        <input name="fieldorder" type="hidden" value="[Name],[EmailAddress],[Message]">
+        <input name="requiredfields" type="hidden" value="[Name],[EmailAddress]"> <input name="subject" type="hidden"
+          value="Email enquiry from your website">
+      </form>
+    </div>
+    <div>
+      <h2>Delivery schedule</h2>
+      <p>
+        As standard we provide frequent replenishment's to clients in London on Monday, Wednesday and Friday.
+      </p>
+      <p>
+        Although we are happy to build our delivery schedule around you,
+        to match your occupancy patterns and operational schedule.
+      </p>
+      <p>
+        Out-of-hours orders and provisions to out of London companies can be arranged,
+        please contact us with any enquiries.
+      </p>
+    </div>
+  </section>
 </div>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
 $end-body^
