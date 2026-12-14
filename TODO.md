@@ -1,4 +1,5 @@
 # TODO
+- Easy way to compress videos
 - About us:
   - Meet the team
     - pictures, everyone holding a piece of fruit
@@ -23,6 +24,8 @@
     - What do customers generally do
 - Category page changes:
   - Out of stock to bottom
+  - Good placeholder promo video
+  - Good placeholder recipe, blog and special product images
   - Really celebrate each category:
     - 2 promos minimum
       - Instagram videos in categories
