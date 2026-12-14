@@ -17,13 +17,10 @@
     - List can be found at [link for self](<../../Documents/new website/buyers.txt>)
   - Get customer testemonials
     - The colombian embassy email
-- Guest amenity (OR Luxury hospitality provisioning service)
-  - [Voice note transcript](<../../Documents/guest-amenity-transcript.txt>)
+- Guest amenity placeholder text [Colin's notes transcript](<../../Documents/guest-amenity-transcript.txt>)
 - Seasonal products page?
 - Data mining
     - What do customers generally do
-- Home page changes:
-    - Keep "gifts" as one of the 3 header boxes
 - Category page changes:
   - Out of stock to bottom
   - Really celebrate each category:
@@ -35,6 +32,8 @@
       - trending videos 1 side then "join the trend" with a link to buy
   - advertise that good posts get discounts
 - Finishing touches:
+  - Rotate home page boxes
+    - Keep "gifts" as one of the 3 header boxes
   - Maybe better sorting of products in categories? manual perhaps
   - Searching for products by month/continent/country
   - Re-sort products into categories

@@ -1,24 +1,19 @@
 <article class="main-content">
+  <div class="mef">
+    <!--
+  we have a REALLY UGLY site for the greengrocer currently, so this is a rewrite of it...
+  I am also the person who made the really ugly site...
+  -->
+    <section class="$title">
+      [ekm:element]
+      show='yes';
+      allowed_types='image';
+      element_reference='[ekm:categoryid][/ekm:categoryid]_banner-img';
+      edit_button='YES';
+      element_name_default='';
+      output_default='';
+      [/ekm:element]
 
-  [ekm:location]
-  output_start='
-  <section class="category-heading">
-    <div class="breadcrumbs-bg">
-      <div
-        class="flex-display flex-wrap-wrap breadcrumbs container m-padding-top-d m-padding-top-m m-padding-btm-d m-padding-btm-m">
-        ';
-        output_item='<a href="[url]" class="[is_current]">[name]</a>';
-        output_separator='&nbsp;/&nbsp;';
-        output_end='
-      </div>
-
-    </div>
-  </section>
-  ';
-  [/ekm:location]
-
-  <div class="category-description">
-    <div class="category-description-wrapper">
       <!-- im sorry, this comment wont make sense when viewed in inspect element, because it refers to something compiled away.
       I think it only makes sense for me to have a "pick of the week" for categories which do NOT have subcategories.
       like "shop online" dont deserve a pick of the week, cause its a chump.
@@ -27,94 +22,54 @@
       iftype='HAS_SUB_CATEGORIES';
       ifvalue='[ekm:categoryid][/ekm:categoryid]';
       ifthen='
-      <h1 class="category-title">
-        [ekm:categorypagename]categorypageid='[ekm:categoryid][/ekm:categoryid]';[/ekm:categorypagename]
-      </h1>
-
-      <div class="category-promo-box container">
-        [ekm:incategorydescription][/ekm:incategorydescription]
+      <h1 class="title">Shop in person</h1>
+      <div class="title-content">
+        <p>
+          [ekm:incategorydescription][/ekm:incategorydescription]
+        </p>
       </div>
       ';
       ifelse='
-      <div class="max-width">
-        <section class="two-promo-grid-section container l-margin-top-d l-margin-top-m">
-          <div class="promo-grid-item">
-            <div class="promo-grid-item-image">
-              <img
-                src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/header/about-us.webp"
-                alt>
-            </div>
-
-            <div class="promo-grid-item-content">
-              <div class="section-title light-text">
-                [ekm:categorypagename]categorypageid='[ekm:categoryid][/ekm:categoryid]';[/ekm:categorypagename]
-              </div>
-
-              <p>
-                [ekm:incategorydescription][/ekm:incategorydescription]
-              </p>
-            </div>
+      <section class="$promo">
+        <div>
+          <div>
+            <h2>[ekm:categorypagename]categorypageid='[ekm:categoryid][/ekm:categoryid]';[/ekm:categorypagename]
+            </h2>
+            <p>
+              [ekm:incategorydescription][/ekm:incategorydescription]
+            </p>
           </div>
+        </div>
 
-          <div class="promo-grid-item">
-            <div class="promo-grid-item-image">
-              <img
-                src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/header/pick-of-the-week.webp"
-                alt>
-            </div>
+        <div>
+          <div>
+            <h2>Jack's pick of the week</h2>
 
-            <div class="promo-grid-item-content">
-              <div class="section-title light-text">
-                Jack's pick of the week
-              </div>
-
-              <!-- 
+            <!-- 
               my boss has not only allowed me, but RECOMMENDED 
               i write something short for a product for each category each week.
               truly a highlight of my life.
               is this how chloe felt when she got her column in the daily planet in smallville?
               -->
-              [ekm:nested_element]
-              show="yes";
-              allowed_types="text,html";
-              element_reference="[ekm:categoryid][/ekm:categoryid]_jacks-pick-text";
-              edit_button="yes";
-              output_start="<p>";
-                output_end="</p>";
-              element_name_default="Promo Grid Item Paragraph";
-              output_default="Promotional text goes here";
-              [/ekm:nested_element]
-
-              [ekm:nested_element]
-              show="yes";
-              allowed_types="text,html";
-              element_reference="[ekm:categoryid][/ekm:categoryid]_jacks-pick-link";
-              edit_button="yes";
-              output_start="<div class="btn light">";
-                output_end="</div>";
-              element_name_default="cta-btn";
-              output_default="<a href="#">View here!</a>";
-              [/ekm:nested_element]
-            </div>
+            [ekm:nested_element]
+            show="yes";
+            allowed_types="html";
+            element_reference="[ekm:categoryid][/ekm:categoryid]_jacks-pick-text";
+            edit_button="yes";
+            output_start="<p>";
+              output_end="</p>";
+            element_name_default="Promo Grid Item Paragraph";
+            output_default="
+            Promotional text goes here
+            <a class="button" href="#">View here</a>
+            ";
+            [/ekm:nested_element]
           </div>
-        </section>
-      </div>
+        </div>
+      </section>
       ';
       [/ekm:if]
-    </div>
-
-    <div class="category-banner-image-wrapper">
-      [ekm:element]
-      show='yes';
-      allowed_types='image';
-      element_reference='[ekm:categoryid][/ekm:categoryid]_banner-img';
-      edit_button='YES';
-      output_start='<div class="category-banner-image">';
-        output_end='</div>';
-      element_name_default='';
-      output_default='';
-      [/ekm:element]
-    </div>
+    </section>
   </div>
 
   [ekm:if]
@@ -632,21 +587,53 @@
       </div>
     </div>
 
-    <section class="two-promo-grid-section container l-margin-top-d l-margin-top-m">
-      <div class="promo-grid-item promo-grid-reel">
-        <video autoPlay muted disablepictureinpicture playsinline loop>
-          <source
-            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/C.mp4">
-        </video>
-      </div>
+    <div class="mef">
+      <section class="$promo">
+        <div>
+          <div>
+            <h2>Our story</h2>
+            <p>
+              We are the UK's leading online retailer of exotic fruit.
+              We offer the widest range of products to the largest number of online customers.
+            </p>
+            <p>
+              We've been selling to the public and the finest restaurants, bars and hotels since 2014.
+              We also supply food manufacturers
+              (including distillers, breweries, bakers, and confectioners),
+              cosmetics companies, tv shows and film producers!
+            </p>
+            <a class="button" href="$EKM-OUR-STORY-LINK^">Read more here</a>
+          </div>
+          <video class="icon" autoPlay muted disablepictureinpicture playsinline loop>
+            <source
+              src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/C.mp4">
+          </video>
+        </div>
 
-      <div class="promo-grid-item promo-grid-reel">
-        <video autoPlay muted disablepictureinpicture playsinline loop>
-          <source
-            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/D.mp4">
-        </video>
-      </div>
-    </section>
+        <div>
+          <div>
+            <h2>Our blog</h2>
+            <p>
+              Some of our customers have asked us what goes on behind the scenes at a
+              UK-based exotic fruit company and the work that's
+              involved to get weird and wonderful fruits to people's
+              doors. Have you ever wondered the same?
+            </p>
+            <p>
+              Explore the world of exotic fruits with our blog! If you want to improve your exotic fruit knowledge and
+              step
+              further into the tropical fruit world then this is the page to see. Read stories from the UK's top exotic
+              fruit specialists.
+            </p>
+            <a class="button" href="$EKM-BLOG-LINK^">Read our blog here</a>
+          </div>
+          <video class="icon" autoPlay muted disablepictureinpicture playsinline loop>
+            <source
+              src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/D.mp4">
+          </video>
+        </div>
+      </section>
+    </div>
 
     <div class="category-products">
       <div
