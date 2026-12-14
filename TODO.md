@@ -19,7 +19,6 @@
     - The colombian embassy email
 - Guest amenity (OR Luxury hospitality provisioning service)
   - [Voice note transcript](<../../Documents/guest-amenity-transcript.txt>)
-  - Delivery schedule 
 - Seasonal products page?
 - Data mining
     - What do customers generally do
