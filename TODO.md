@@ -1,15 +1,10 @@
 # TODO
-- Shop in person page:
-  - Chocolate room section or 2
-  - Advertise events
-  - Sections:
-    - Events
-    - Short FAQ/Contact us
 - About us:
   - Meet the team
     - pictures, everyone holding a piece of fruit
-    - job titles
     - Still missing people on meet the team:
+      - sam
+      - christina
       - les
       - Angela
     - Missing quotes from:
@@ -104,7 +99,6 @@
 - Show trendy stuff on home page and in its respective categories
 
 ### Colin
-- Book a call
 - Cull products and get USPs
 - Categories photos/videos from Aimee
 - Once we launch, concerns/limitations
