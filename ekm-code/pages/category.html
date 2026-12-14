@@ -56,11 +56,13 @@
             allowed_types="html";
             element_reference="[ekm:categoryid][/ekm:categoryid]_jacks-pick-text";
             edit_button="yes";
-            output_start="<p>";
-              output_end="</p>";
             element_name_default="Promo Grid Item Paragraph";
             output_default="
-            Promotional text goes here
+            <p>
+              I haven't chosen a favourite here yet, sorry,
+              I'm sure every fruit tastes good,
+              I'll make my decision one day, please check back soon!
+            </p>
             <a class="button" href="#">View here</a>
             ";
             [/ekm:nested_element]
@@ -591,45 +593,51 @@
       <section class="$promo">
         <div>
           <div>
-            <h2>Our story</h2>
+            <h2>Be creative</h2>
             <p>
-              We are the UK's leading online retailer of exotic fruit.
-              We offer the widest range of products to the largest number of online customers.
+              The bests posts and stories which tag
+              <a href="https://www.instagram.com/myexoticfruit/">@myexoticfruit</a> on instagram
+              win a discount code for 75% of your next order!
             </p>
             <p>
-              We've been selling to the public and the finest restaurants, bars and hotels since 2014.
-              We also supply food manufacturers
-              (including distillers, breweries, bakers, and confectioners),
-              cosmetics companies, tv shows and film producers!
+              You can view posts which tag us
+              <a href="https: //www.instagram.com/myexoticfruit/tagged/">here</a>
+              for some inspiration!
             </p>
-            <a class="button" href="$EKM-OUR-STORY-LINK^">Read more here</a>
+            <p>
+              Feel free to reach out to us with any special requests regarding media!
+            </p>
+            <a class="button" href="https://www.instagram.com/myexoticfruit/tagged/">Find inspiration</a>
+            <a class="button" href="https://my-exotic-fruit.28.ekm.shop/contact-us-2-w.asp">Contact us</a>
           </div>
           <video class="icon" autoPlay muted disablepictureinpicture playsinline loop>
             <source
-              src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/C.mp4">
+              src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/promo-video.mp4">
           </video>
         </div>
 
         <div>
           <div>
-            <h2>Our blog</h2>
+            <h2>Video of the month</h2>
+
+            [ekm:nested_element]
+            show="yes";
+            allowed_types="html";
+            element_reference="[ekm:categoryid][/ekm:categoryid]_video-of-the-month-text";
+            edit_button="yes";
+            element_name_default="Promo Grid Item Paragraph";
+            output_default="
             <p>
-              Some of our customers have asked us what goes on behind the scenes at a
-              UK-based exotic fruit company and the work that's
-              involved to get weird and wonderful fruits to people's
-              doors. Have you ever wondered the same?
+              Please feel free to tag us in a video trying out something in this category,
+              you would be the first this month!
             </p>
-            <p>
-              Explore the world of exotic fruits with our blog! If you want to improve your exotic fruit knowledge and
-              step
-              further into the tropical fruit world then this is the page to see. Read stories from the UK's top exotic
-              fruit specialists.
-            </p>
-            <a class="button" href="$EKM-BLOG-LINK^">Read our blog here</a>
+            <a class="button" target="_blank" href="https://www.instagram.com/myexoticfruit/">Follow us</a>
+            ";
+            [/ekm:nested_element]
           </div>
           <video class="icon" autoPlay muted disablepictureinpicture playsinline loop>
             <source
-              src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/D.mp4">
+              src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/video-of-the-month.mp4">
           </video>
         </div>
       </section>
@@ -650,107 +658,58 @@
       </div>
     </div>
 
+    <div class="mef">
+      <section class="$promo">
+        <div>
+          <div>
+            <h2>Learn more about [ekm:categorypagename][/ekm:categorypagename]</h2>
 
-    [ekm:if]
-    iftype='ELEMENT_NOT_EMPTY';
-    ifvalue='[ekm:categoryid][/ekm:categoryid]_promo-grid-item-1-head';
-    ifthen='
-    <section class="two-promo-grid-section container">
-
-      <div class="promo-grid-item">
-        <div class="promo-grid-item-image">
-          <img
-            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/A.webp"
+            [ekm:nested_element]
+            show="yes";
+            allowed_types="html";
+            element_reference="[ekm:categoryid][/ekm:categoryid]_blog-post";
+            edit_button="yes";
+            element_name_default="Promo Grid Item Paragraph";
+            output_default="
+            <p>
+              We write a lot of blog posts,
+              I am sure we will soon write a blog post on
+              this type of produce, check back soon :(
+            </p>
+            <a class="button" target="_blank" href="https://my-exotic-fruit.28.ekm.shop/blogs">View blogs</a>
+            ";
+            [/ekm:nested_element]
+          </div>
+          <img class="icon"
+            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/blog.webp"
             alt>
         </div>
 
-        <div class="promo-grid-item-content">
+        <div>
+          <div>
+            <h2>Luxury [ekm:categorypagename][/ekm:categorypagename]</h2>
 
-          [ekm:nested_element]
-          show="yes";
-          allowed_types="text,html";
-          element_reference="[ekm:categoryid][/ekm:categoryid]_promo-grid-item-1-head";
-          edit_button="yes";
-          output_start="<div class="section-title light-text">";
-            output_end="</div>";
-          element_name_default="";
-          output_default="";
-          [/ekm:nested_element]
-
-          [ekm:nested_element]
-          show="yes";
-          allowed_types="text,html";
-          element_reference="[ekm:categoryid][/ekm:categoryid]_promo-grid-item-1-paragraph";
-          edit_button="yes";
-          output_start="<p>";
-            output_end="</p>";
-          element_name_default="Promo Grid Item Paragraph";
-          output_default="Promotional text goes here";
-          [/ekm:nested_element]
-
-          [ekm:nested_element]
-          show="yes";
-          allowed_types="text,html";
-          element_reference="[ekm:categoryid][/ekm:categoryid]_promo-grid-item-1-cta-button";
-          edit_button="yes";
-          output_start="<div class="btn light">";
-            output_end="</div>";
-          element_name_default="cta-btn";
-          output_default="<a href="#">Shop Now</a>";
-          [/ekm:nested_element]
-
-        </div>
-      </div>
-
-      <div class="promo-grid-item">
-        <div class="promo-grid-item-image">
-          <img
-            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/B.webp"
+            [ekm:nested_element]
+            show="yes";
+            allowed_types="html";
+            element_reference="[ekm:categoryid][/ekm:categoryid]_luxury_item";
+            edit_button="yes";
+            element_name_default="Promo Grid Item Paragraph";
+            output_default="
+            <p>
+              There is some very special produce in this category,
+              we just have not chosen our favourite yet, check back soon!
+            </p>
+            <a class="button" target="_blank" href="https://www.instagram.com/myexoticfruit/">Follow us</a>
+            ";
+            [/ekm:nested_element]
+          </div>
+          <img class="icon"
+            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/special-product.webp"
             alt>
         </div>
-
-        <div class="promo-grid-item-content">
-
-          [ekm:nested_element]
-          show="yes";
-          allowed_types="text,html";
-          element_reference="[ekm:categoryid][/ekm:categoryid]_promo-grid-item-2-head";
-          edit_button="yes";
-          output_start="<div class="section-title light-text">";
-            output_end="</div>";
-          element_name_default="Promo Two";
-          output_default="";
-          [/ekm:nested_element]
-
-          [ekm:nested_element]
-          show="yes";
-          allowed_types="text,html";
-          element_reference="[ekm:categoryid][/ekm:categoryid]_promo-grid-item-2-paragraph";
-          edit_button="yes";
-          output_start="<p>";
-            output_end="</p>";
-          element_name_default="Promo Grid Item Paragraph";
-          output_default="Promotional text goes here";
-          [/ekm:nested_element]
-
-          [ekm:nested_element]
-          show="yes";
-          allowed_types="text,html";
-          element_reference="[ekm:categoryid][/ekm:categoryid]_promo-grid-item-2-cta-button";
-          edit_button="yes";
-          output_start="<div class="btn light">";
-            output_end="</div>";
-          element_name_default="cta-btn";
-          output_default="<a href="#">Shop Now</a>";
-          [/ekm:nested_element]
-
-        </div>
-      </div>
-
-    </section>
-    ';
-    ifelse='';
-    [/ekm:if]
+      </section>
+    </div>
 
     <div class="category-products">
       <div
@@ -765,73 +724,63 @@
 
     </div>
 
-    <section class="two-promo-grid-section container l-margin-top-d l-margin-top-m">
-      <div class="promo-grid-item">
-        <div class="promo-grid-item-image">
-          <img
-            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/E.webp"
+    <div class="mef">
+      <section class="$promo">
+        <div>
+          <div>
+            <h2>A recipe including [ekm:categorypagename][/ekm:categorypagename]</h2>
+
+            [ekm:nested_element]
+            show="yes";
+            allowed_types="html";
+            element_reference="[ekm:categoryid][/ekm:categoryid]_recipe-text";
+            edit_button="yes";
+            element_name_default="Promo Grid Item Paragraph";
+            output_default="
+            <p>
+              You can get 20% off when you send us a recipe!
+            </p>
+            <p>
+              Send us a recipe for any of the produce we sell on our website, including images, which we can post on our
+              website. Your discount code will be emailed to you, no minimum spend required.
+              Please send your recipes to info@myexoticfruit.com
+            </p>
+
+            <a class="button" href="mailto:info@myexoticfruit.com">Email us a recipe!</a>
+            ";
+            [/ekm:nested_element]
+          </div>
+          <img class="icon"
+            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/recipe.webp"
             alt>
         </div>
 
-        <div class="promo-grid-item-content">
-          <div class="section-title light-text">
-            Our favourite recipes
+        <div>
+          <div>
+            <h2>Trendy [ekm:categorypagename][/ekm:categorypagename]</h2>
+
+            [ekm:nested_element]
+            show="yes";
+            allowed_types="html";
+            element_reference="[ekm:categoryid][/ekm:categoryid]_trending";
+            edit_button="yes";
+            element_name_default="Promo Grid Item Paragraph";
+            output_default="
+            <p>
+              Anyone can be a trendsetter, it just so happens no one has been yet for
+              this specific category, at least as far as we know,
+              please feel free to make our produce trendy :)
+            </p>
+            <a class="button" target="_blank" href="https://www.instagram.com/myexoticfruit/">Follow us</a>
+            ";
+            [/ekm:nested_element]
           </div>
-
-          [ekm:nested_element]
-          show="yes";
-          allowed_types="html";
-          element_reference="[ekm:categoryid][/ekm:categoryid]_recipe_text";
-          edit_button="yes";
-          element_name_default="Promo Grid Item Paragraph";
-          output_default="
-          <p>
-            We recommend kent mangoes, they can be used to make
-            <a title="Lamb and mango curry - recipe" href="https://www.bbcgoodfood.com/recipes/lamb-mango-curry"
-              target="_blank" rel="noopener" class="light-text underline">this</a>
-            hearty lamb and mango curry;
-            <a title="Mango and coconut trifles - recipe"
-              href="https://www.bbcgoodfood.com/recipes/mango-coconut-trifles" target="_blank" rel="noopener"
-              class="light-text underline">
-              these
-            </a>
-            delightful mango and coconut trifles, and
-            <a title="Mango sorbet - recipe" href="https://www.bbcgoodfood.com/recipes/mango-sorbet" target="_blank"
-              rel="noopener" class="light-text underline">this</a>
-            heavenly mango sorbet, the perfect summer treat!
-          </p>
-
-          <div class="btn light"><a href="">Buy kent mangoes</a></div>
-          ";
-          [/ekm:nested_element]
-        </div>
-      </div>
-
-      <div class="promo-grid-item">
-        <div class="promo-grid-item-image">
-          <img
-            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/F.webp"
+          <img class="icon"
+            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/trending.webp"
             alt>
         </div>
-
-        <div class="promo-grid-item-content">
-          [ekm:nested_element]
-          show="yes";
-          allowed_types="html";
-          element_reference="[ekm:categoryid][/ekm:categoryid]_footer_promo_2";
-          edit_button="yes";
-          element_name_default="Promo Grid Item Paragraph";
-          output_default="
-          <div class="section-title light-text">
-            Title
-          </div>
-          <p>maybe link a video</p>
-          <div class="btn light"><a href="">Click</a></div>
-          ";
-          [/ekm:nested_element]
-        </div>
-      </div>
-    </section>
+      </section>
+    </div>
     ';
     output_options_start='
     <div class="shopui-product-variant-preview">
