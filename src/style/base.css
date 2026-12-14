@@ -99,7 +99,7 @@ body {
     --split-padding: 0;
 
     --story-width: 50%;
-    --story-margin: 15%;
+    --story-margin: 10%;
 
     --logo-grid-span: 70%;
   }
@@ -192,6 +192,10 @@ body {
 
   .invert {
     filter: invert(1);
+  }
+
+  .flip {
+    transform: scaleX(-1);
   }
 
   .flex {
