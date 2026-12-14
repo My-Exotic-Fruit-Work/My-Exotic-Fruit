@@ -5,10 +5,10 @@
   >div {
     flex: 0 0 var(--story-width);
     max-width: var(--story-width);
-    box-sizing: border-box;
+    margin-inline: auto;
+    height: fit-content;
 
     img {
-      display: block;
       margin-inline: auto;
     }
   }
@@ -18,12 +18,6 @@
 
     &:not(:last-child) {
       margin-bottom: calc(-1 * var(--story-margin));
-    }
-  }
-
-  >:nth-child(odd) {
-    &:nth-last-child(2) {
-      margin-top: calc(-1 * var(--story-margin));
     }
   }
 }

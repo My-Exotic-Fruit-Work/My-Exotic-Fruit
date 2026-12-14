@@ -75,7 +75,7 @@ body {
   --split-top: 1px solid var(--grey-tint);
   --split-padding: 16px;
 
-  --story-width: 95%;
+  --story-width: 80%;
   --story-margin: 0;
 
   --logo-grid-span: 90%;
