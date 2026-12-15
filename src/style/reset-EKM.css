@@ -18,4 +18,8 @@
     font-family: "Figtree MEF",
       sans-serif !important;
   }
+
+  .main-content-webpage {
+    margin-top: 0;
+  }
 }
