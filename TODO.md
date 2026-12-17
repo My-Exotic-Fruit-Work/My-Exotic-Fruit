@@ -63,6 +63,9 @@
   - Pop up for newsletter when purchasing
   - Live chat
   - Figure out discount codes
+  - New pictures of gift baskets, with wrapping
+  - Make text on promos more clear
+  - Better corporate gifting banner
 
 ### External
 - Invoice script:
