@@ -87,3 +87,19 @@
 - Cull products and get USPs
 - Categories photos/videos from Aimee
 - Once we launch, concerns/limitations
+
+### Questions for EKM
+- How can I move out of stock products to the bottom - preferably without clientside JS
+- Setting up EKM pay
+- Best way to set up USPs on the left - preferably without clientside JS
+- Setting up "contact us" boxes for different emails (trade@ and thegreengrocer@)
+- Setting up emails
+- Setting up discounts
+- Checkbox at checkout asking if they are ok with subsitutions
+- Shipping integration, sending emails, tracking progress on website
+- How to sort products by "most popular" in a category
+- Giving products "unlimited stock"
+- Handling pre-orders:
+  - Should have seperate delivery charge for each pre-order product
+  - Display when a product is pre-order only
+  - Pop-up with when the pre-order is expected to be fullfilled
