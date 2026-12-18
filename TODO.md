@@ -34,6 +34,7 @@
     - Advertising to people to make videos
       - trending videos 1 side then "join the trend" with a link to buy
   - advertise that good posts get discounts
+  - Do NOT put placeholders
 - Finishing touches:
   - Rotate home page boxes
     - Keep "gifts" as one of the 3 header boxes
@@ -94,7 +95,7 @@
 ### Questions for EKM
 - How can I move out of stock products to the bottom - preferably without clientside JS
 - Setting up EKM pay
-- Best way to set up USPs on the left - preferably without clientside JS
+- Best way to set up USPs on the left of product pages - preferably without clientside JS
 - Setting up "contact us" boxes for different emails (trade@ and thegreengrocer@)
 - Setting up emails
 - Setting up discounts
