@@ -1,9 +1,5 @@
 <article class="main-content">
   <div class="mef">
-    <!--
-  we have a REALLY UGLY site for the greengrocer currently, so this is a rewrite of it...
-  I am also the person who made the really ugly site...
-  -->
     <section class="$title">
       [ekm:element]
       show='yes';
@@ -22,7 +18,7 @@
       iftype='HAS_SUB_CATEGORIES';
       ifvalue='[ekm:categoryid][/ekm:categoryid]';
       ifthen='
-      <h1 class="title">Shop in person</h1>
+      <h1 class="title">[ekm:categorypagename][/ekm:categorypagename]</h1>
       <div class="title-content">
         <p>
           [ekm:incategorydescription][/ekm:incategorydescription]
@@ -54,7 +50,7 @@
             [ekm:nested_element]
             show="yes";
             allowed_types="html";
-            element_reference="[ekm:categoryid][/ekm:categoryid]_jacks-pick-text";
+            element_reference="[ekm:categoryid][/ekm:categoryid]_jacks-pick-promo";
             edit_button="yes";
             element_name_default="Promo Grid Item Paragraph";
             output_default="
@@ -684,13 +680,11 @@
             ";
             [/ekm:nested_element]
           </div>
-          <object class="icon"
-            data="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/blog.webp"
-            type="image/webp">
-            <img class="icon"
-              src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/Fallback/blog.webp"
-              alt="Photo unavailable">
-          </object>
+
+          <img class="icon"
+            onerror="this.onerror=null; this.src='https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/Fallback/blog.webp'"
+            alt=""
+            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/blog.webp">
         </div>
 
         <div>
@@ -712,13 +706,11 @@
             ";
             [/ekm:nested_element]
           </div>
-          <object class="icon"
-            data="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/special-product.webp"
-            type="image/webp">
-            <img class="icon"
-              src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/Fallback/special-product.webp"
-              alt="Photo unavailable">
-          </object>
+
+          <img class="icon"
+            onerror="this.onerror=null; this.src='https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/Fallback/special-product.webp'"
+            alt=""
+            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/special-product.webp">
         </div>
       </section>
     </div>
@@ -762,13 +754,11 @@
             ";
             [/ekm:nested_element]
           </div>
-          <object class="icon"
-            data="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/recipe.webp"
-            type="image/webp">
-            <img class="icon"
-              src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/Fallback/recipe.webp"
-              alt="Photo unavailable">
-          </object>
+
+          <img class="icon"
+            onerror="this.onerror=null; this.src='https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/Fallback/recipe.webp'"
+            alt=""
+            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/recipe.webp">
         </div>
 
         <div>
@@ -791,13 +781,11 @@
             ";
             [/ekm:nested_element]
           </div>
-          <object class="icon"
-            data="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/trending.webp"
-            type="image/webp">
-            <img class="icon"
-              src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/Fallback/trending.webp"
-              alt="Photo unavailable">
-          </object>
+
+          <img class="icon"
+            onerror="this.onerror=null; this.src='https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/Fallback/trending.webp'"
+            alt=""
+            src="https://my-exotic-fruit.myexoticfruit.workers.dev/images/shop-online/categories/promos/[ekm:categorypagename][/ekm:categorypagename]/trending.webp">
         </div>
       </section>
     </div>
